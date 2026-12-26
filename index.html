@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b1f">
+  <meta name="description" content="La magie du Nouvel An frappe à votre porte. Ouvrez votre cadeau et partagez vos vœux personnalisés.">
+  <title>Bonne année ✦</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Bonne année">
+  <meta property="og:title" content="Bonne année — Un cadeau vous attend">
+  <meta property="og:description" content="Un message du Nouvel An personnalisé, un cadeau magique, des feux d'artifice et une petite mélodie… rien que pour vous.">
+  <meta property="og:url" content="https://site-nouvel-an.vercel.app/">
+  <meta property="og:image" content="https://site-nouvel-an.vercel.app/og-image.png">
+  <meta property="og:image:secure_url" content="https://site-nouvel-an.vercel.app/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Carte du Nouvel An étoilée avec la tour Eiffel illuminée et le titre Bonne année">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bonne année — Un cadeau vous attend">
+  <meta name="twitter:description" content="Un message du Nouvel An personnalisé, un cadeau magique, des feux d'artifice et une petite mélodie… rien que pour vous.">
+  <meta name="twitter:image" content="https://site-nouvel-an.vercel.app/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b1f'/%3E%3Cpath d='M32 6l4.6 15.4L52 26l-12.4 9.8L43 52 32 42.4 21 52l3.4-16.2L12 26l15.4-4.6z' fill='%23f0c96a'/%3E%3Ccircle cx='32' cy='30' r='5' fill='%23fff6d8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="entree-active">
+  <!-- Écran d'entrée : façade illuminée et porte du réveillon -->
+  <section class="entree" id="entree" aria-label="Entrée du réveillon du Nouvel An">
+    <div class="entree__ciel" aria-hidden="true"></div>
+    <svg class="entree__lune" viewBox="0 0 80 80" aria-hidden="true">
+      <defs>
+        <radialGradient id="lune-entree">
+          <stop offset="0%" stop-color="#fff3c9" stop-opacity="0.55"/>
+          <stop offset="100%" stop-color="#fff3c9" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="40" cy="40" r="40" fill="url(#lune-entree)"/>
+      <path d="M44 16 A24 24 0 1 0 44 64 A28 28 0 0 1 44 16 Z" fill="#fbe7ae"/>
+    </svg>
+
+    <div class="facade" id="facade" aria-hidden="true">
+      <div class="facade__toit">
+        <span class="facade__guirlande"></span>
+      </div>
+      <div class="facade__mur">
+        <span class="facade__fenetre facade__fenetre--gauche"></span>
+        <span class="facade__fenetre facade__fenetre--droite"></span>
+        <div class="facade__cadre">
+          <div class="porte" id="porte">
+            <span class="porte__planche porte__planche--1"></span>
+            <span class="porte__planche porte__planche--2"></span>
+            <span class="porte__planche porte__planche--3"></span>
+            <span class="porte__barre porte__barre--haut"></span>
+            <span class="porte__barre porte__barre--bas"></span>
+            <span class="porte__poignee"></span>
+            <svg class="porte__couronne" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="50" fill="none" stroke="var(--or)" stroke-width="2.6" stroke-dasharray="0.5 8.5" stroke-linecap="round" opacity="0.9"/>
+              <circle cx="60" cy="60" r="42" fill="none" stroke="var(--or-clair)" stroke-width="1" opacity="0.45"/>
+              <g fill="var(--or-clair)">
+                <path d="M60 1 l2.7 6.6 7 .6 -5.4 4.6 1.7 6.9 -6 -3.7 -6 3.7 1.7 -6.9 -5.4 -4.6 7 -.6z"/>
+                <path d="M12 84 l1.8 4.3 4.6 .4 -3.5 3.1 1.1 4.5 -4 -2.4 -4 2.4 1.1 -4.5 -3.5 -3.1 4.6 -.4z"/>
+                <path d="M108 84 l1.8 4.3 4.6 .4 -3.5 3.1 1.1 4.5 -4 -2.4 -4 2.4 1.1 -4.5 -3.5 -3.1 4.6 -.4z"/>
+              </g>
+              <g fill="var(--or)">
+                <circle cx="22" cy="30" r="2.2"/><circle cx="98" cy="30" r="2.2"/>
+                <circle cx="15" cy="58" r="2.2"/><circle cx="105" cy="58" r="2.2"/>
+                <circle cx="32" cy="104" r="2.2"/><circle cx="88" cy="104" r="2.2"/>
+              </g>
+            </svg>
+            <span class="porte__numero">31</span>
+          </div>
+          <div class="facade__lumiere" id="facade-lumiere"></div>
+        </div>
+      </div>
+    </div>
+    <div class="entree__lumiere" aria-hidden="true"></div>
+
+    <div class="entree__actions" id="entree-actions">
+      <button class="bouton bouton--principal" id="toquer" type="button">
+        <span aria-hidden="true">🚪</span> Toquez à la porte
+      </button>
+      <button class="entree__passer" id="passer" type="button">Passer »</button>
+      <button class="bouton-son entree__son" id="entree-son" type="button" aria-pressed="true" aria-label="Couper le son">
+        <span id="entree-son-icone" aria-hidden="true">🔊</span> <span id="entree-son-texte">Couper le son</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Ciel : voiles colorés, étoiles, comète, poussière dorée, magie, flash -->
+  <div class="aurore" aria-hidden="true">
+    <span class="aurore__bande aurore__bande--1"></span>
+    <span class="aurore__bande aurore__bande--2"></span>
+    <span class="aurore__bande aurore__bande--3"></span>
+  </div>
+  <canvas id="etoiles" aria-hidden="true"></canvas>
+
+  <svg class="comete" viewBox="0 0 160 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="comete-queue" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#9d84ff" stop-opacity="0"/>
+        <stop offset="55%" stop-color="#f0c96a" stop-opacity="0.65"/>
+        <stop offset="100%" stop-color="#fff6d8"/>
+      </linearGradient>
+      <radialGradient id="comete-tete" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#fffdf2"/>
+        <stop offset="45%" stop-color="#fbe7ae"/>
+        <stop offset="100%" stop-color="#f0c96a" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <path d="M6 34 Q70 18 128 30" fill="none" stroke="url(#comete-queue)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M36 45 Q86 31 132 33" fill="none" stroke="url(#comete-queue)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <circle cx="134" cy="31" r="18" fill="url(#comete-tete)"/>
+    <path d="M134 14 l4.4 10.4 11.2 1.2 -8.5 7.4 2.5 11 -9.6 -5.9 -9.6 5.9 2.5 -11 -8.5 -7.4 11.2 -1.2z" fill="#fff8dc"/>
+  </svg>
+
+  <canvas id="neige" aria-hidden="true"></canvas>
+  <canvas id="magie" aria-hidden="true"></canvas>
+  <div class="flash" id="flash" aria-hidden="true"></div>
+  <div class="halo halo--violet" aria-hidden="true"></div>
+  <div class="halo halo--rose" aria-hidden="true"></div>
+  <div class="lueur-douce" aria-hidden="true"></div>
+
+  <!-- Salon du réveillon (révélé après l'ouverture de la porte) -->
+  <div class="salon" id="salon" aria-hidden="true">
+    <div class="salon__mur"></div>
+    <div class="salon__plancher"></div>
+    <div class="salon__lumiere"></div>
+    <div class="salon__cheminee"><span class="salon__feu"></span></div>
+
+    <div class="salon__fenetre">
+      <div class="salon__nuit">
+        <span class="salon__etoile" style="left:14%;top:22%"></span>
+        <span class="salon__etoile" style="left:34%;top:12%"></span>
+        <span class="salon__etoile" style="left:58%;top:28%"></span>
+        <span class="salon__etoile" style="left:80%;top:14%"></span>
+        <span class="salon__etoile" style="left:72%;top:56%"></span>
+        <span class="salon__etoile" style="left:26%;top:64%"></span>
+        <svg class="salon__comete" id="salon-comete" viewBox="0 0 120 40">
+          <defs>
+            <linearGradient id="comete-trainee" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#fbe7ae" stop-opacity="0"/>
+              <stop offset="100%" stop-color="#fff6d8"/>
+            </linearGradient>
+          </defs>
+          <path d="M4 24 Q44 14 88 20" fill="none" stroke="url(#comete-trainee)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M22 32 Q54 23 90 23" fill="none" stroke="url(#comete-trainee)" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+          <circle cx="94" cy="21" r="11" fill="#fbe7ae" opacity="0.28"/>
+          <path d="M94 9 l3.2 7.6 8.2 .9 -6.2 5.4 1.8 8 -7 -4.3 -7 4.3 1.8 -8 -6.2 -5.4 8.2 -.9z" fill="#fff6d8"/>
+        </svg>
+      </div>
+      <div class="salon__croisillon salon__croisillon--v"></div>
+      <div class="salon__croisillon salon__croisillon--h"></div>
+      <div class="salon__rebord"></div>
+    </div>
+
+    <!-- Tour Eiffel illuminée, clin d'œil au réveillon parisien -->
+    <svg class="salon__tour" viewBox="0 0 260 320" aria-hidden="true">
+      <defs>
+        <linearGradient id="tour-or" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#fff0c2"/>
+          <stop offset="45%" stop-color="#e8bd62"/>
+          <stop offset="100%" stop-color="#a8752c"/>
+        </linearGradient>
+        <radialGradient id="tour-halo">
+          <stop offset="0%" stop-color="#fff6d1" stop-opacity="0.95"/>
+          <stop offset="100%" stop-color="#f0c96a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="130" cy="312" rx="104" ry="10" fill="#03051a" opacity="0.55"/>
+      <circle cx="130" cy="36" r="64" fill="url(#tour-halo)" class="tour__lumiere"/>
+      <g fill="#fbe7ae" opacity="0.13">
+        <path d="M130 58 L6 4 L16 0 Z"/>
+        <path d="M130 58 L254 4 L244 0 Z"/>
+      </g>
+      <g fill="url(#tour-or)">
+        <path d="M127 44 h6 l3 26 h-12 z"/>
+        <path d="M122 70 h16 l4 32 h-24 z"/>
+        <rect x="112" y="102" width="36" height="7" rx="2"/>
+        <path d="M117 109 h26 l8 46 h-42 z"/>
+        <rect x="100" y="155" width="60" height="8" rx="2"/>
+        <path d="M104 163 h52 l10 52 h-72 z"/>
+        <rect x="86" y="215" width="88" height="10" rx="2.5"/>
+        <path d="M90 225 h80 l4 22 h-88 z"/>
+        <path d="M90 247 L62 308 H102 Q130 252 158 308 H198 L170 247 Z"/>
+        <rect x="54" y="304" width="52" height="8" rx="2"/>
+        <rect x="154" y="304" width="52" height="8" rx="2"/>
+      </g>
+      <g fill="none" stroke="#6b4a1c" stroke-width="1.6" opacity="0.55" stroke-linecap="round">
+        <path d="M122 76 l14 22 M138 76 l-14 22 M120 112 l18 32 M140 112 l-18 32 M114 168 l26 38 M144 168 l-26 38 M106 232 l22 12 M154 232 l-22 12 M98 254 l20 48 M162 254 l-20 48"/>
+      </g>
+      <g fill="#fff8dc">
+        <circle cx="130" cy="46" r="3.2" class="lum lum--1"/>
+        <circle cx="119" cy="120" r="2.2" class="lum lum--2"/>
+        <circle cx="141" cy="120" r="2.2" class="lum lum--3"/>
+        <circle cx="114" cy="182" r="2.4" class="lum lum--4"/>
+        <circle cx="146" cy="182" r="2.4" class="lum lum--5"/>
+        <circle cx="110" cy="238" r="2.4" class="lum lum--6"/>
+        <circle cx="150" cy="238" r="2.4" class="lum lum--7"/>
+        <circle cx="80" cy="288" r="2.2" class="lum lum--8"/>
+        <circle cx="180" cy="288" r="2.2" class="lum lum--1"/>
+      </g>
+      <g fill="#fff6d8">
+        <path d="M52 58 l2.2 5 5 2.2 -5 2.2 -2.2 5 -2.2 -5 -5 -2.2 5 -2.2z" class="lum lum--3"/>
+        <path d="M208 80 l1.8 4 4 1.8 -4 1.8 -1.8 4 -1.8 -4 -4 -1.8 4 -1.8z" class="lum lum--6"/>
+        <path d="M36 132 l1.5 3.4 3.4 1.5 -3.4 1.5 -1.5 3.4 -1.5 -3.4 -3.4 -1.5 3.4 -1.5z" class="lum lum--2"/>
+        <path d="M226 148 l1.6 3.6 3.6 1.6 -3.6 1.6 -1.6 3.6 -1.6 -3.6 -3.6 -1.6 3.6 -1.6z" class="lum lum--5"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Ciel de Paris en bas de page -->
+  <svg class="skyline" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="ville-fond" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1a2152"/><stop offset="100%" stop-color="#0b0f2e"/>
+      </linearGradient>
+      <linearGradient id="ville-toits" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#2a3474"/><stop offset="100%" stop-color="#111740"/>
+      </linearGradient>
+      <linearGradient id="ville-tour" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#f0c96a"/><stop offset="100%" stop-color="#7a5a26"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Colline lointaine -->
+    <path d="M0 134 Q160 108 320 126 T640 118 T960 128 T1200 112 V160 H0Z" fill="url(#ville-fond)"/>
+
+    <!-- Toits d'arrière-plan -->
+    <g fill="#161d4c">
+      <path d="M96 142 V118 L116 106 H158 L178 118 V142 Z"/>
+      <path d="M470 142 V112 L492 98 H540 L562 112 V142 Z"/>
+      <path d="M742 142 V116 L762 104 H808 L828 116 V142 Z"/>
+      <path d="M1118 142 V110 L1140 96 H1180 L1200 108 V142 Z"/>
+    </g>
+
+    <!-- Immeuble 1 -->
+    <g>
+      <rect x="28" y="100" width="120" height="60" fill="url(#ville-toits)"/>
+      <path d="M18 102 L58 80 H118 L158 102 Z" fill="#222c66"/>
+      <rect x="76" y="70" width="9" height="18" fill="#1a2254"/>
+      <rect x="124" y="74" width="9" height="16" fill="#1a2254"/>
+      <g fill="#f0c96a">
+        <rect x="44" y="110" width="12" height="14" opacity="0.9"/><rect x="82" y="110" width="12" height="14" opacity="0.65"/><rect x="120" y="110" width="12" height="14" opacity="0.85"/>
+        <rect x="44" y="134" width="12" height="14" opacity="0.5"/><rect x="120" y="134" width="12" height="14" opacity="0.7"/>
+      </g>
+    </g>
+
+    <!-- Dôme à l'ancienne -->
+    <g>
+      <rect x="336" y="122" width="170" height="38" fill="#1d2658"/>
+      <path d="M330 124 L421 96 L512 124 Z" fill="#27326e"/>
+      <rect x="352" y="124" width="7" height="36" fill="#2c3878"/>
+      <rect x="482" y="124" width="7" height="36" fill="#2c3878"/>
+      <path d="M386 124 Q386 96 421 90 Q456 96 456 124 Z" fill="#2b3776"/>
+      <rect x="416" y="76" width="10" height="16" fill="#2b3776"/>
+      <path d="M421 62 l3.4 8.2 8.8 1 -6.6 5.8 1.9 8.6 -7.5 -4.6 -7.5 4.6 1.9 -8.6 -6.6 -5.8 8.8 -1z" fill="#f0c96a" opacity="0.9"/>
+      <g fill="#f0c96a">
+        <rect x="402" y="132" width="9" height="12" opacity="0.7"/><rect x="432" y="132" width="9" height="12" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Tour Eiffel -->
+    <g opacity="0.9">
+      <ellipse cx="620" cy="156" rx="56" ry="5" fill="#04061a" opacity="0.5"/>
+      <g fill="url(#ville-tour)">
+        <path d="M618 58 h4 l2 16 h-8 z"/>
+        <path d="M615 74 h10 l4 24 h-18 z"/>
+        <rect x="609" y="98" width="22" height="4" rx="1"/>
+        <path d="M611 102 h18 l6 24 h-30 z"/>
+        <rect x="602" y="126" width="36" height="5" rx="1.5"/>
+        <path d="M604 131 L588 160 H604 Q620 133 636 160 H652 L636 131 Z"/>
+      </g>
+      <g fill="none" stroke="#3b2a10" stroke-width="1.2" opacity="0.55">
+        <path d="M616 78 l10 20 M624 78 l-10 20 M612 106 l16 20 M628 106 l-16 20"/>
+      </g>
+      <circle cx="620" cy="58" r="3" fill="#fff6d8" class="lum lum--2"/>
+      <circle cx="612" cy="106" r="2" fill="#fff8dc" class="lum lum--4"/>
+      <circle cx="628" cy="106" r="2" fill="#fff8dc" class="lum lum--6"/>
+    </g>
+
+    <!-- Immeuble 2 -->
+    <g>
+      <rect x="716" y="104" width="132" height="56" fill="url(#ville-toits)"/>
+      <path d="M706 106 L748 84 H816 L858 106 Z" fill="#222c66"/>
+      <rect x="762" y="74" width="9" height="18" fill="#1a2254"/>
+      <rect x="812" y="78" width="8" height="16" fill="#1a2254"/>
+      <g fill="#f0c96a">
+        <rect x="734" y="114" width="12" height="13" opacity="0.85"/><rect x="774" y="114" width="12" height="13" opacity="0.6"/><rect x="812" y="114" width="12" height="13" opacity="0.9"/>
+        <rect x="734" y="138" width="12" height="13" opacity="0.6"/><rect x="812" y="138" width="12" height="13" opacity="0.55"/>
+      </g>
+    </g>
+
+    <!-- Dôme clair -->
+    <g>
+      <rect x="904" y="122" width="84" height="38" fill="#1c2558"/>
+      <path d="M914 122 Q914 92 946 88 Q978 92 978 122 Z" fill="#3a478f"/>
+      <rect x="941" y="74" width="10" height="16" fill="#3a478f"/>
+      <circle cx="946" cy="72" r="2.6" fill="#fff6d8"/>
+      <rect x="916" y="122" width="60" height="5" fill="#2c3878"/>
+      <g fill="#f0c96a">
+        <rect x="922" y="134" width="9" height="12" opacity="0.8"/><rect x="946" y="134" width="9" height="12" opacity="0.6"/><rect x="964" y="134" width="9" height="12" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Immeuble 3 -->
+    <g>
+      <rect x="1044" y="94" width="128" height="66" fill="url(#ville-toits)"/>
+      <path d="M1034 96 L1078 72 H1140 L1182 96 Z" fill="#222c66"/>
+      <rect x="1092" y="60" width="10" height="20" fill="#1a2254"/>
+      <rect x="1132" y="66" width="8" height="16" fill="#1a2254"/>
+      <g fill="#f0c96a">
+        <rect x="1062" y="106" width="12" height="14" opacity="0.8"/><rect x="1098" y="106" width="12" height="14" opacity="0.6"/><rect x="1138" y="106" width="12" height="14" opacity="0.85"/>
+        <rect x="1062" y="132" width="12" height="14" opacity="0.55"/><rect x="1138" y="132" width="12" height="14" opacity="0.7"/>
+      </g>
+    </g>
+
+    <!-- Guirlandes entre les toits -->
+    <path d="M158 100 Q200 116 232 98 M506 112 Q560 134 600 120 M660 118 Q690 130 712 108 M848 104 Q880 120 906 112" fill="none" stroke="#f0c96a" stroke-width="1.4" opacity="0.55" stroke-dasharray="3 5"/>
+    <g fill="#f8e3a6" opacity="0.9">
+      <circle cx="196" cy="106" r="2"/><circle cx="560" cy="122" r="2"/><circle cx="684" cy="122" r="2"/><circle cx="880" cy="112" r="2"/>
+    </g>
+  </svg>
+
+  <main class="scene">
+    <header class="topbar">
+      <p class="topbar__label">✦ La magie du Nouvel An ✦</p>
+      <button class="bouton-son" id="son" type="button" aria-pressed="true" aria-label="Couper le son">
+        <span id="son-icone" aria-hidden="true">🔊</span> <span id="son-texte">Couper le son</span>
+      </button>
+    </header>
+
+    <section class="stage" id="intro" aria-label="Votre cadeau du Nouvel An" aria-hidden="true">
+      <p class="eyebrow">Le Nouvel An frappe à votre porte</p>
+
+      <button class="cadeau-bouton" id="cadeau-bouton" type="button" aria-label="Toucher le cadeau pour découvrir la surprise">
+        <span class="cadeau" id="cadeau" aria-hidden="true">
+          <span class="cadeau__eclat"></span>
+          <span class="cadeau__couvercle">
+            <span class="cadeau__couvercle-dessus"></span>
+            <span class="cadeau__couvercle-face">
+              <span class="cadeau__ruban-couvercle"></span>
+            </span>
+            <span class="cadeau__noeud">
+              <span class="cadeau__ruban-boucle cadeau__ruban-boucle--gauche"></span>
+              <span class="cadeau__ruban-boucle cadeau__ruban-boucle--droite"></span>
+              <span class="cadeau__noeud-centre"></span>
+            </span>
+          </span>
+          <span class="cadeau__boite">
+            <span class="cadeau__face cadeau__face--avant">
+              <span class="cadeau__reflet"></span>
+              <span class="cadeau__ruban-vertical"></span>
+              <span class="cadeau__ruban-horizontal"></span>
+              <span class="cadeau__fente cadeau__fente--1"></span>
+              <span class="cadeau__fente cadeau__fente--2"></span>
+              <span class="cadeau__fente cadeau__fente--3"></span>
+            </span>
+            <span class="cadeau__face cadeau__face--droite">
+              <span class="cadeau__ruban-droite"></span>
+              <span class="cadeau__fente cadeau__fente--4"></span>
+            </span>
+          </span>
+          <span class="cadeau__ombre"></span>
+        </span>
+      </button>
+
+      <div class="jauge" id="jauge" hidden>
+        <p class="jauge__label" id="jauge-label">Touchez le cadeau — 0 / 3</p>
+        <div class="jauge__piste"><div class="jauge__remplissage" id="jauge-remplissage"></div></div>
+        <p class="jauge__aide">Trois touchers pour libérer la magie ✨</p>
+      </div>
+
+      <!-- Carte qui sort de la boîte, grandit et se retourne -->
+      <div class="carte-volante" id="carte-volante" aria-hidden="true" hidden>
+        <div class="carte-volante__interieur">
+          <div class="carte-volante__face carte-volante__face--dos">
+            <span class="carte-volante__sceau">✦</span>
+            <span>Pour vous</span>
+          </div>
+          <div class="carte-volante__face carte-volante__face--recto">
+            <span class="carte-volante__titre" id="carte-volante-titre">Bonne année !</span>
+            <span class="carte-volante__trait">✦ ✦ ✦</span>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="titre" id="titre-intro">Psst… le Nouvel An a laissé quelque chose pour vous<span class="titre__nom" id="intro-nom"></span></h1>
+      <p class="sous-titre">Fermez les yeux, faites un vœu, puis touchez le cadeau.</p>
+      <button class="bouton bouton--principal" id="ouvrir" type="button">
+        <span aria-hidden="true">✨</span> Découvrir ma surprise
+      </button>
+    </section>
+
+    <section class="revele" id="revele" aria-live="polite" hidden>
+      <div class="carte">
+        <p class="eyebrow">Pour toi, avec tous mes vœux</p>
+        <h1 class="titre titre--revele" id="titre-annee">Bonne année !</h1>
+        <div class="trait" aria-hidden="true">✦</div>
+
+        <button class="ciel-interactif" id="ciel-interactif" type="button" aria-label="Toucher le ciel pour y accrocher une étoile">
+          <svg class="ciel" viewBox="0 0 280 290" role="img" aria-label="Un ciel du Nouvel An à illuminer d'étoiles">
+            <defs>
+              <clipPath id="ciel-clip"><circle cx="140" cy="145" r="131"/></clipPath>
+              <radialGradient id="ciel-nuit" cx="50%" cy="34%" r="78%">
+                <stop offset="0%" stop-color="#3d3f9e"/>
+                <stop offset="52%" stop-color="#1b2262"/>
+                <stop offset="100%" stop-color="#090d30"/>
+              </radialGradient>
+              <radialGradient id="lune-lueur">
+                <stop offset="0%" stop-color="#fff3c9" stop-opacity="0.7"/>
+                <stop offset="100%" stop-color="#fff3c9" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="etoile-lueur">
+                <stop offset="0%" stop-color="#fff6d8" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#f0c96a" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="ciel-ville" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0d133c"/>
+                <stop offset="100%" stop-color="#05081f"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Ciel nocturne -->
+            <circle cx="140" cy="145" r="131" fill="url(#ciel-nuit)"/>
+            <circle cx="140" cy="145" r="131" fill="none" stroke="rgba(240,201,106,0.5)" stroke-width="1.6"/>
+
+            <!-- Lune et étoiles fixes -->
+            <circle cx="56" cy="62" r="28" fill="url(#lune-lueur)"/>
+            <path d="M60 45 A17 17 0 1 0 60 79 A20 20 0 0 1 60 45 Z" fill="#fbe7ae"/>
+            <g fill="#fff6d8">
+              <circle cx="34" cy="122" r="1.6" class="lum lum--2"/>
+              <circle cx="246" cy="108" r="1.8" class="lum lum--4"/>
+              <circle cx="228" cy="52" r="1.4" class="lum lum--6"/>
+              <circle cx="160" cy="30" r="1.5" class="lum lum--1"/>
+              <circle cx="34" cy="186" r="1.5" class="lum lum--5"/>
+              <circle cx="252" cy="186" r="1.4" class="lum lum--3"/>
+            </g>
+
+            <!-- Toits de Paris au pied du ciel -->
+            <g clip-path="url(#ciel-clip)">
+              <g fill="url(#ciel-ville)">
+                <path d="M4 250 V232 H38 V224 L50 217 H74 V250 Z"/>
+                <path d="M76 250 V236 H104 V228 L114 222 H132 V250 Z"/>
+                <path d="M182 250 V226 L194 219 H214 V250 Z"/>
+                <path d="M218 250 V234 H246 V226 L256 220 H280 V250 Z"/>
+                <path d="M0 250 H280 V285 H0 Z"/>
+              </g>
+              <!-- Petite tour Eiffel -->
+              <g fill="#f0c96a" opacity="0.85">
+                <path d="M138 198 h4 l1.6 12 h-7.2 z"/>
+                <path d="M134.6 210 h10.8 l3 14 h-16.8 z"/>
+                <rect x="131" y="224" width="18" height="3" rx="1"/>
+                <path d="M132.5 227 h15 l3.4 15 h-21.8 z"/>
+                <path d="M135 242 L126 256 H135 Q140 240 145 256 H154 L145 242 Z"/>
+              </g>
+              <g fill="#fbe7ae" opacity="0.85">
+                <rect x="54" y="232" width="5" height="7"/><rect x="64" y="232" width="5" height="7"/>
+                <rect x="86" y="238" width="5" height="6"/><rect x="98" y="238" width="5" height="6"/>
+                <rect x="192" y="230" width="5" height="7"/><rect x="203" y="230" width="5" height="7"/>
+                <rect x="228" y="236" width="5" height="6"/><rect x="238" y="236" width="5" height="6"/>
+              </g>
+            </g>
+
+            <!-- Étoiles ajoutées au toucher -->
+            <g id="ciel-etoiles-ajoutees"></g>
+          </svg>
+        </button>
+        <p class="ciel-indice" id="ciel-indice">Touchez le ciel pour y accrocher des étoiles ✨</p>
+
+        <p class="message" id="message-carte"></p>
+        <p class="signature">Avec tous mes vœux,<br><span id="signature-nom"></span></p>
+
+        <div class="actions">
+          <button class="bouton bouton--musique" id="musique" type="button" aria-pressed="false">
+            <span id="musique-icone" aria-hidden="true">♪</span>
+            <span id="musique-texte">Activer la mélodie</span>
+          </button>
+          <button class="bouton bouton--partager" id="ouvrir-partage" type="button">
+            <span aria-hidden="true">💌</span> Envoyer mes vœux
+          </button>
+          <button class="bouton bouton--revoir" id="revoir" type="button" hidden>
+            <span aria-hidden="true">🎆</span> Revoir la magie
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pied">✧ Que cette nouvelle année soit lumineuse ✧</footer>
+  </main>
+
+  <dialog class="partage" id="partage" aria-labelledby="partage-titre">
+    <div class="partage__cadre">
+      <div class="partage__entete">
+        <h2 class="partage__titre" id="partage-titre">Envoyer mes vœux</h2>
+        <button class="partage__fermer" id="partage-fermer" type="button" aria-label="Fermer la fenêtre">×</button>
+      </div>
+      <p class="partage__intro">Personnalisez votre message, puis envoyez votre lien du Nouvel An.</p>
+
+      <form id="form-partage" class="partage__form">
+        <div class="champ">
+          <label for="champ-pour">Nom du destinataire <span class="requis" aria-hidden="true">*</span></label>
+          <input id="champ-pour" name="pour" type="text" maxlength="40" required placeholder="Ex. Camille" autocomplete="off">
+        </div>
+        <div class="champ">
+          <label for="champ-de">De la part de</label>
+          <input id="champ-de" name="de" type="text" maxlength="40" placeholder="Ex. Alex" autocomplete="off">
+        </div>
+        <fieldset class="messages-choix">
+          <legend>Choisissez votre message</legend>
+          <div class="messages-choix__grille">
+            <label class="choix"><input type="radio" name="msg" value="famille" checked><span>🏡 Famille</span></label>
+            <label class="choix"><input type="radio" name="msg" value="ami"><span>🌟 Ami</span></label>
+            <label class="choix"><input type="radio" name="msg" value="amour"><span>💌 Amour</span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="apercu">
+        <p class="apercu__label">Aperçu du message</p>
+        <p class="apercu__titre" id="apercu-titre"></p>
+        <p class="apercu__texte" id="apercu-message"></p>
+        <p class="apercu__signature" id="apercu-signature"></p>
+      </div>
+
+      <div class="lien-partage">
+        <label for="lien-genere">Votre lien personnalisé</label>
+        <div class="lien-partage__ligne">
+          <input id="lien-genere" type="text" readonly aria-label="Lien personnalisé à partager">
+          <button class="bouton-copier" id="copier" type="button">Copier</button>
+        </div>
+      </div>
+
+      <p class="partage__statut" id="partage-statut" role="status" aria-live="polite"></p>
+
+      <div class="partage__grille">
+        <a class="partage__option" id="part-whatsapp" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💬</span> WhatsApp</a>
+        <a class="partage__option" id="part-sms"><span aria-hidden="true">✉️</span> SMS</a>
+        <a class="partage__option" id="part-facebook" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span> Facebook</a>
+        <a class="partage__option" id="part-telegram" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✈</span> Telegram</a>
+        <a class="partage__option" id="part-x" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">𝕏</span> X</a>
+        <a class="partage__option" id="part-email"><span aria-hidden="true">@</span> E-mail</a>
+        <button class="partage__option" id="part-copier" type="button"><span aria-hidden="true">🔗</span> Copier le lien</button>
+        <button class="partage__option" id="part-natif" type="button" hidden><span aria-hidden="true">↗</span> Plus de partages</button>
+      </div>
+      <p class="partage__aide" id="partage-aide">Renseignez le nom du destinataire pour activer le partage.</p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
