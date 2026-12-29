@@ -3,59 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#150a4a">
-  <meta name="description" content="La nuit la plus fun de l'année commence derrière cette porte. Toquez, ouvrez votre cadeau et partagez vos vœux du Nouvel An.">
+  <meta name="theme-color" content="#071226">
+  <meta name="description" content="La nuit la plus féerique de l'année commence derrière cette porte. Toquez, ouvrez votre écrin et partagez vos vœux du Nouvel An sous les étoiles.">
   <title>Bonne année ✦</title>
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Bonne année">
   <meta property="og:title" content="Bonne année — Un cadeau vous attend derrière la porte">
-  <meta property="og:description" content="Toquez à la porte, ouvrez votre cadeau, accrochez des étoiles au ciel et envoyez vos vœux personnalisés. Une nuit de fête rien que pour vous.">
+  <meta property="og:description" content="Toquez à la porte, ouvrez votre écrin, accrochez douze étoiles au ciel et envoyez vos vœux personnalisés. Une nuit céleste rien que pour vous.">
   <meta property="og:url" content="https://site-nouvel-an-five.vercel.app/">
   <meta property="og:image" content="https://site-nouvel-an-five.vercel.app/og-image.png">
   <meta property="og:image:secure_url" content="https://site-nouvel-an-five.vercel.app/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Affiche colorée du Nouvel An : titre Bonne année, fenêtre parisienne, cadeau 3D, feux d'artifice et bandeau défilant">
+  <meta property="og:image:alt" content="Affiche « Nuit céleste » du Nouvel An : titre Bonne Année 2027 en lettres serif et or, arche étoilée sous les aurores, rideaux bleu nuit et écrin ivoire à ruban sarcelle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bonne année — Un cadeau vous attend derrière la porte">
-  <meta name="twitter:description" content="Toquez à la porte, ouvrez votre cadeau, accrochez des étoiles au ciel et envoyez vos vœux personnalisés.">
+  <meta name="twitter:description" content="Toquez à la porte, ouvrez votre écrin, accrochez douze étoiles au ciel et envoyez vos vœux personnalisés.">
   <meta name="twitter:image" content="https://site-nouvel-an-five.vercel.app/og-image.png">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23150a4a'/%3E%3Cg fill='%23ffd23f'%3E%3Crect x='28' y='2' width='8' height='20' rx='4'/%3E%3Crect x='28' y='42' width='8' height='20' rx='4'/%3E%3Crect x='2' y='28' width='20' height='8' rx='4'/%3E%3Crect x='42' y='28' width='20' height='8' rx='4'/%3E%3Crect x='10' y='10' width='8' height='20' rx='4' transform='rotate(-45 14 20)'/%3E%3Crect x='46' y='34' width='8' height='20' rx='4' transform='rotate(-45 50 44)'/%3E%3Crect x='10' y='34' width='8' height='20' rx='4' transform='rotate(45 14 44)'/%3E%3Crect x='46' y='10' width='8' height='20' rx='4' transform='rotate(45 50 20)'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='13' fill='%23ff6b3d'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23fff4d2'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071226'/%3E%3Cpath d='M38 12a21 21 0 1 0 13 34 17 17 0 1 1-13-34z' fill='%23e8c57a'/%3E%3Cpath d='M44 18l2.4 6.2 6.2 2.4-6.2 2.4L44 35.2l-2.4-6.2-6.2-2.4 6.2-2.4z' fill='%23f7e3b2'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="chargement entree-active">
 
-  <!-- Loader : la fête se prépare -->
-  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Chargement de la fête">
-    <div class="loader__rays" aria-hidden="true"></div>
+  <!-- Loader : la nuit se prépare -->
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Chargement de la nuit étoilée">
+    <div class="loader__aurore" aria-hidden="true"></div>
     <div class="loader__in">
-      <div class="badge badge--loader" aria-hidden="true">
-        <svg class="badge__ring" viewBox="0 0 200 200">
-          <defs><path id="loader-cercle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
-          <text><textPath href="#loader-cercle" startOffset="0">BONNE ANNÉE ✦ <tspan class="js-annee">2027</tspan> ✦ LA NUIT LA PLUS FUN ✦ </textPath></text>
+      <div class="loader__astre" aria-hidden="true">
+        <svg viewBox="0 0 160 160">
+          <circle cx="80" cy="80" r="74" fill="none" stroke="rgba(232,197,122,.28)" stroke-width="1"/>
+          <circle cx="80" cy="80" r="65" fill="none" stroke="rgba(232,197,122,.5)" stroke-width="1" stroke-dasharray="1.5 7" stroke-linecap="round"/>
+          <path d="M90 40a40 40 0 1 0 20 64 32 32 0 1 1-20-64z" fill="#f7e3b2"/>
+          <path d="M112 47l3.2 8.4 8.4 3.2-8.4 3.2-3.2 8.4-3.2-8.4-8.4-3.2 8.4-3.2z" fill="#e8c57a"/>
+          <circle cx="80" cy="6" r="2.2" fill="#e8c57a"/><circle cx="154" cy="80" r="2.2" fill="#e8c57a"/><circle cx="6" cy="80" r="1.8" fill="#f7e3b2"/>
         </svg>
-        <span class="badge__coeur">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#ffd23f"/><path d="M32 13l4.6 12.6L49 30l-12.4 4.4L32 47l-4.6-12.6L15 30l12.4-4.4z" fill="#ff6b3d"/><circle cx="32" cy="30" r="4" fill="#fff4d2"/></svg>
-        </span>
       </div>
-      <p class="loader__titre">Bonne année</p>
-      <p class="loader__sous" id="loader-msg">On gonfle les ballons…</p>
+      <p class="loader__sur">31 décembre · Le réveillon se prépare</p>
+      <p class="loader__titre">Bonne <em>année</em></p>
+      <p class="loader__sous" id="loader-msg">On allume les étoiles…</p>
       <div class="loader__piste"><div class="loader__barre" id="loader-jauge"></div></div>
       <p class="loader__pct"><span id="loader-pourcent">0</span> %</p>
     </div>
   </div>
 
-  <!-- Décor de fond : nuit étoilée, rayons, halos, grain -->
+  <!-- Décor de fond : nuit céleste, aurores, halos -->
   <div class="bg" aria-hidden="true">
     <div class="bg__base"></div>
-    <div class="bg__rays"></div>
+    <div class="bg__aurore"><i></i><i></i><i></i></div>
     <div class="bg__glow bg__glow--1"></div>
     <div class="bg__glow bg__glow--2"></div>
     <div class="bg__glow bg__glow--3"></div>
+    <div class="bg__vignette"></div>
   </div>
   <canvas id="etoiles" aria-hidden="true"></canvas>
   <canvas id="poussiere" aria-hidden="true"></canvas>
@@ -63,310 +65,132 @@
   <div class="flash" id="flash" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <!-- ============ SCÈNE 1 : LA FAÇADE ============ -->
+  <!-- ============ SCÈNE 1 : LE PORTAIL ============ -->
   <section class="entree" id="entree" aria-label="Entrée du réveillon du Nouvel An">
     <div class="entree__fond" aria-hidden="true">
-      <div class="lune"><span class="lune__disque"></span></div>
-      <svg class="nuage nuage--e1" viewBox="0 0 92 48"><path d="M20 44 Q6 44 6 32 Q6 22 18 22 Q22 8 38 8 Q52 8 56 20 Q72 18 76 30 Q88 32 86 44 Z"/></svg>
-      <svg class="nuage nuage--e2" viewBox="0 0 92 48"><path d="M20 44 Q6 44 6 32 Q6 22 18 22 Q22 8 38 8 Q52 8 56 20 Q72 18 76 30 Q88 32 86 44 Z"/></svg>
+      <div class="entree__aurore"></div>
+      <svg class="constellation constellation--g" viewBox="0 0 220 320">
+        <path d="M28 40 L96 96 L52 164 L128 214 L74 286" fill="none" stroke="rgba(232,197,122,.45)" stroke-width="1"/>
+        <path d="M96 96 L160 62 M52 164 L18 220 M128 214 L182 248" fill="none" stroke="rgba(232,197,122,.3)" stroke-width="1"/>
+        <g fill="#f7e3b2"><circle cx="28" cy="40" r="2.6"/><circle cx="96" cy="96" r="3.4"/><circle cx="52" cy="164" r="2.4"/><circle cx="128" cy="214" r="3.6"/><circle cx="74" cy="286" r="2.2"/><circle cx="160" cy="62" r="2"/><circle cx="18" cy="220" r="1.8"/><circle cx="182" cy="248" r="2.2"/></g>
+        <path d="M96 84l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" fill="#f7e3b2" class="scintille"/>
+        <path d="M128 202l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" fill="#e8c57a" class="scintille"/>
+      </svg>
+      <svg class="constellation constellation--d" viewBox="0 0 220 320">
+        <path d="M192 52 L128 112 L170 178 L96 232 L148 292" fill="none" stroke="rgba(232,197,122,.45)" stroke-width="1"/>
+        <path d="M128 112 L66 78 M170 178 L204 228 M96 232 L42 266" fill="none" stroke="rgba(232,197,122,.3)" stroke-width="1"/>
+        <g fill="#f7e3b2"><circle cx="192" cy="52" r="2.6"/><circle cx="128" cy="112" r="3.4"/><circle cx="170" cy="178" r="2.4"/><circle cx="96" cy="232" r="3.6"/><circle cx="148" cy="292" r="2.2"/><circle cx="66" cy="78" r="2"/><circle cx="204" cy="228" r="1.8"/><circle cx="42" cy="266" r="2.2"/></g>
+        <path d="M128 100l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" fill="#f7e3b2" class="scintille"/>
+        <path d="M96 220l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" fill="#e8c57a" class="scintille"/>
+      </svg>
       <span class="entree__lueur-sol"></span>
     </div>
 
-    <div class="entree__top">
-      <p class="pastille pastille--corail">31 décembre · Ce soir</p>
+    <header class="entree__top">
+      <p class="eyebrow"><span class="eyebrow__filet" aria-hidden="true"></span>31 décembre · Réveillon</p>
       <button class="son" id="entree-son" type="button" aria-pressed="true" aria-label="Couper le son">
         <span class="son__rond" id="entree-son-icone" aria-hidden="true">🔊</span><span class="son__txt" id="entree-son-texte">Couper le son</span>
       </button>
-    </div>
+    </header>
 
     <div class="entree__scene">
       <div class="entree__titre">
         <p class="kicker">Le réveillon commence ici</p>
-        <h1 class="affiche affiche--hero">
-          <span class="affiche__mot">Bonne</span>
-          <span class="affiche__mot affiche__mot--2">Année
-            <span class="anneau" aria-hidden="true"><span class="anneau__etoile">✦</span><span class="js-annee">2027</span></span>
-          </span>
+        <h1 class="titre-hero">
+          <span class="titre-hero__mot">Bonne</span>
+          <span class="titre-hero__mot titre-hero__mot--or">Année</span>
+          <span class="titre-hero__annee"><span class="js-annee">2027</span></span>
         </h1>
-        <p class="lede">Un cadeau vous attend derrière cette porte.<br>Toquez, et la fête commence&nbsp;!</p>
+        <p class="lede">Un cadeau vous attend derrière cette porte.<br>Toquez, et la nuit s'illumine.</p>
       </div>
 
       <div class="facade" id="facade">
-        <svg class="facade__svg" viewBox="0 0 900 660" role="img" aria-label="Façade parisienne illuminée pour le réveillon, avec une porte décorée et des fenêtres pleines de fête">
+        <svg class="facade__svg" viewBox="0 0 640 760" role="img" aria-label="Portail céleste doré sous un croissant de lune, avec une porte ornée prête à s'ouvrir sur la lumière">
           <defs>
-            <linearGradient id="f-mur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9c0"/><stop offset=".55" stop-color="#f4c99b"/><stop offset="1" stop-color="#dfa184"/></linearGradient>
-            <linearGradient id="f-cote" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a0f6e" stop-opacity=".38"/><stop offset=".16" stop-color="#2a0f6e" stop-opacity="0"/><stop offset=".84" stop-color="#2a0f6e" stop-opacity="0"/><stop offset="1" stop-color="#2a0f6e" stop-opacity=".42"/></linearGradient>
-            <linearGradient id="f-toit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5238b8"/><stop offset="1" stop-color="#271566"/></linearGradient>
-            <linearGradient id="f-vitre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c9"/><stop offset=".45" stop-color="#ffd35c"/><stop offset="1" stop-color="#ff8f3e"/></linearGradient>
-            <linearGradient id="f-vitre2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdf8a"/><stop offset="1" stop-color="#ff7a45"/></linearGradient>
-            <linearGradient id="f-sol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#37208c"/><stop offset="1" stop-color="#120838"/></linearGradient>
-            <linearGradient id="f-enseigne" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43199a"/><stop offset="1" stop-color="#22094f"/></linearGradient>
-            <radialGradient id="f-lueur"><stop offset="0" stop-color="#ffd66b" stop-opacity=".9"/><stop offset=".55" stop-color="#ffb23e" stop-opacity=".35"/><stop offset="1" stop-color="#ffb23e" stop-opacity="0"/></radialGradient>
-            <radialGradient id="f-lampe"><stop offset="0" stop-color="#fff2b8" stop-opacity=".95"/><stop offset=".45" stop-color="#ffcf5d" stop-opacity=".4"/><stop offset="1" stop-color="#ffcf5d" stop-opacity="0"/></radialGradient>
-            <filter id="f-flou" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
-            <clipPath id="f-clip-cafe"><rect x="104" y="524" width="222" height="62" rx="8"/></clipPath>
-            <clipPath id="f-clip-boutique"><rect x="566" y="524" width="230" height="62" rx="8"/></clipPath>
-            <clipPath id="f-clip-auvent-g"><path d="M100 496 H330 L340 520 H92 Z"/></clipPath>
-            <clipPath id="f-clip-auvent-d"><path d="M570 496 H800 L808 520 H562 Z"/></clipPath>
+            <radialGradient id="p-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9ccfff" stop-opacity=".22"/><stop offset=".55" stop-color="#86ebc9" stop-opacity=".08"/><stop offset="1" stop-color="#86ebc9" stop-opacity="0"/></radialGradient>
+            <linearGradient id="p-or" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9e8bd"/><stop offset=".5" stop-color="#e8c57a"/><stop offset="1" stop-color="#b98c3e"/></linearGradient>
+            <radialGradient id="p-sol" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7e3b2" stop-opacity=".42"/><stop offset=".5" stop-color="#9ccfff" stop-opacity=".14"/><stop offset="1" stop-color="#9ccfff" stop-opacity="0"/></radialGradient>
           </defs>
 
-          <!-- Halo général -->
-          <ellipse cx="450" cy="540" rx="440" ry="200" fill="url(#f-lueur)" opacity=".2"/>
+          <!-- halo & anneaux célestes -->
+          <circle cx="320" cy="360" r="300" fill="url(#p-halo)"/>
+          <circle cx="320" cy="360" r="268" fill="none" stroke="#e8c57a" stroke-opacity=".22" stroke-width="1"/>
+          <circle cx="320" cy="360" r="286" fill="none" stroke="#e8c57a" stroke-opacity=".3" stroke-width="1.2" stroke-dasharray="1 11" stroke-linecap="round"/>
 
-          <!-- Cheminées et fumée -->
-          <g opacity=".16" fill="#fff4d2"><circle cx="190" cy="6" r="12"/><circle cx="204" cy="-6" r="15"/><circle cx="222" cy="-18" r="18"/><circle cx="708" cy="14" r="11"/><circle cx="722" cy="2" r="14"/><circle cx="740" cy="-10" r="17"/></g>
-          <g stroke="#120a2c" stroke-width="3" stroke-linejoin="round">
-            <rect x="168" y="20" width="64" height="62" fill="#f2c496"/>
-            <rect x="176" y="4" width="14" height="18" rx="3" fill="#e0703f"/><rect x="195" y="4" width="14" height="18" rx="3" fill="#e0703f"/><rect x="214" y="4" width="14" height="18" rx="3" fill="#e0703f"/>
-            <rect x="668" y="28" width="64" height="54" fill="#f2c496"/>
-            <rect x="676" y="12" width="14" height="18" rx="3" fill="#e0703f"/><rect x="695" y="12" width="14" height="18" rx="3" fill="#e0703f"/><rect x="714" y="12" width="14" height="18" rx="3" fill="#e0703f"/>
-          </g>
-
-          <!-- Toit mansardé -->
-          <path d="M62 100 L112 22 H788 L838 100 Z" fill="url(#f-toit)" stroke="#120a2c" stroke-width="3.5" stroke-linejoin="round"/>
-          <g stroke="#fff4d2" stroke-width="2" opacity=".14"><path d="M140 100 L174 22 M220 100 L240 22 M300 100 L308 22 M380 100 L376 22 M460 100 L452 22 M540 100 L536 22 M620 100 L618 22 M700 100 L694 22 M780 100 L762 22"/></g>
-          <rect x="110" y="16" width="680" height="11" rx="5.5" fill="#6a55d6" stroke="#120a2c" stroke-width="3"/>
-          <!-- Chien-chat sur le toit -->
-          <g transform="translate(588 16)" fill="#120a2c"><path d="M-16 0 Q-20 -16 -8 -17 L-9 -25 L-2 -19 Q2 -20 5 -19 L11 -25 L10 -16 Q20 -12 16 0 Z"/><path d="M16 -4 Q30 -6 28 -22" fill="none" stroke="#120a2c" stroke-width="5" stroke-linecap="round"/></g>
-          <!-- Lucarne -->
-          <g stroke="#120a2c" stroke-linejoin="round">
-            <rect x="404" y="40" width="92" height="66" rx="8" fill="#fff1d0" stroke-width="3"/>
-            <rect x="414" y="50" width="72" height="50" rx="5" fill="url(#f-vitre)" stroke-width="2.5"/>
-            <path d="M392 46 L450 20 L508 46 Z" fill="#ff6b3d" stroke-width="3"/>
-            <rect x="447.5" y="50" width="5" height="50" fill="#fff1d0" stroke-width="1.5"/><rect x="414" y="73" width="72" height="5" fill="#fff1d0" stroke-width="1.5"/>
-          </g>
-          <path d="M422 96 Q426 70 444 62 Q442 82 436 94 Z" fill="#7a2f1f" opacity=".5"/>
-
-          <!-- Mur -->
-          <rect x="84" y="100" width="732" height="488" fill="url(#f-mur)" stroke="#120a2c" stroke-width="3.5"/>
-          <rect x="86" y="102" width="728" height="484" fill="url(#f-cote)"/>
-          <g stroke="#b77b52" stroke-width="1.5" opacity=".22"><path d="M110 134 H190 M250 134 H330 M370 134 H450 M530 134 H610 M690 134 H790 M110 286 H280 M620 286 H790 M110 446 H200 M700 446 H790 M110 560 H340 M560 560 H790"/></g>
-          <!-- Corniche -->
-          <rect x="62" y="94" width="776" height="22" rx="7" fill="#fff3d4" stroke="#120a2c" stroke-width="3.5"/>
-          <rect x="84" y="116" width="732" height="7" fill="#3a1a8a" opacity=".28"/>
-          <!-- Moulures d'étage -->
-          <rect x="84" y="292" width="732" height="9" fill="#ffeccb" stroke="#120a2c" stroke-width="2.5"/>
-          <rect x="84" y="449" width="732" height="9" fill="#ffeccb" stroke="#120a2c" stroke-width="2.5"/>
-          <!-- Plaque centrale -->
-          <ellipse cx="450" cy="330" rx="62" ry="20" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-          <text x="450" y="335" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="12" letter-spacing="1.6" fill="#ff6b3d">RÉVEILLON</text>
-
-          <!-- ÉTAGE 2 : trois fenêtres -->
-          <!-- Fenêtre gauche : danseurs -->
-          <g>
-            <rect x="161" y="140" width="108" height="120" rx="10" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-            <rect x="169" y="148" width="92" height="104" rx="6" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="2.5"/>
-            <g fill="#39125c" opacity=".92">
-              <g transform="translate(198 196)">
-                <circle cx="0" cy="-34" r="7"/><path d="M-5 -27 Q0 -24 5 -27 L8 -4 Q0 1 -8 -4 Z"/><path d="M-8 -4 L-17 30 H17 L8 -4 Z"/>
-                <path d="M-5 -24 L-21 -36 M5 -24 L20 -42" stroke="#39125c" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-              </g>
-              <g transform="translate(236 196)">
-                <circle cx="0" cy="-30" r="7"/><path d="M-8 -23 H8 L7 6 H-7 Z"/><path d="M-7 6 L-10 32 H-2 L0 12 L2 32 H10 L7 6 Z"/>
-                <path d="M-8 -21 L-21 -40 M8 -21 L20 -28" stroke="#39125c" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-              </g>
-            </g>
-            <g><rect x="180" y="160" width="6" height="6" fill="#ff6b3d" transform="rotate(20 183 163)"/><rect x="250" y="168" width="6" height="6" fill="#2fe0b2" transform="rotate(-25 253 171)"/><rect x="246" y="228" width="6" height="6" fill="#ffd23f" transform="rotate(35 249 231)"/></g>
-            <path d="M169 148 H190 L169 190 Z" fill="#fff" opacity=".22"/>
-            <rect x="212.5" y="148" width="5" height="104" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/><rect x="169" y="193" width="92" height="5" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/>
-            <rect x="157" y="258" width="116" height="10" rx="3" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-            <rect x="153" y="274" width="124" height="6" rx="3" fill="#160c38"/><path d="M161 280 V294 M175 280 V294 M189 280 V294 M203 280 V294 M217 280 V294 M231 280 V294 M245 280 V294 M259 280 V294 M273 280 V294" stroke="#160c38" stroke-width="3.5"/><rect x="147" y="292" width="136" height="9" rx="4" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-          </g>
-          <!-- Fenêtre centrale : ballons -->
-          <g>
-            <rect x="396" y="140" width="108" height="120" rx="10" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-            <rect x="404" y="148" width="92" height="104" rx="6" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="2.5"/>
-            <g fill="none" stroke="#7a3a1c" stroke-width="1.6"><path d="M434 190 Q436 222 450 244 M462 180 Q458 216 450 244 M446 204 Q440 226 450 244"/></g>
-            <ellipse cx="434" cy="178" rx="12" ry="15" fill="#ff6b3d" opacity=".92"/><ellipse cx="462" cy="168" rx="12" ry="15" fill="#2fe0b2" opacity=".92"/><ellipse cx="446" cy="194" rx="10" ry="13" fill="#ff5fa2" opacity=".92"/>
-            <circle cx="430" cy="173" r="2.6" fill="#fff" opacity=".6"/><circle cx="458" cy="163" r="2.6" fill="#fff" opacity=".6"/>
-            <g fill="#39125c" opacity=".85"><path d="M418 238 l3 7 7 1 -5 5 1.4 7 -6.4-4 -6.4 4 1.4-7 -5-5 7-1z"/><circle cx="480" cy="228" r="3"/><circle cx="420" cy="214" r="2.4"/><circle cx="478" cy="204" r="2.6"/></g>
-            <path d="M404 148 H425 L404 190 Z" fill="#fff" opacity=".22"/>
-            <rect x="447.5" y="148" width="5" height="104" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/><rect x="404" y="193" width="92" height="5" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/>
-            <rect x="392" y="258" width="116" height="10" rx="3" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-            <rect x="388" y="274" width="124" height="6" rx="3" fill="#160c38"/><path d="M396 280 V294 M410 280 V294 M424 280 V294 M438 280 V294 M452 280 V294 M466 280 V294 M480 280 V294 M494 280 V294 M508 280 V294" stroke="#160c38" stroke-width="3.5"/><rect x="382" y="292" width="136" height="9" rx="4" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-          </g>
-          <!-- Fenêtre droite : chat à chapeau -->
-          <g>
-            <rect x="631" y="140" width="108" height="120" rx="10" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-            <rect x="639" y="148" width="92" height="104" rx="6" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="2.5"/>
-            <g transform="translate(676 240)" fill="#39125c">
-              <path d="M-17 12 Q-23 -8 -11 -18 L-12 -30 L-4 -23 Q0 -24 4 -23 L12 -30 L11 -18 Q24 -8 18 12 Z"/>
-              <path d="M18 4 Q32 2 30 -14" fill="none" stroke="#39125c" stroke-width="5.5" stroke-linecap="round"/>
-              <circle cx="-5.5" cy="-16" r="1.8" fill="#ffd35c"/><circle cx="5.5" cy="-16" r="1.8" fill="#ffd35c"/>
-            </g>
-            <path d="M668 210 L678 190 L688 210 Z" fill="#ff5fa2" stroke="#120a2c" stroke-width="2" stroke-linejoin="round"/><circle cx="678" cy="189" r="3.4" fill="#ffd23f" stroke="#120a2c" stroke-width="1.5"/>
-            <g><circle cx="658" cy="166" r="2.6" fill="#ff6b3d"/><circle cx="712" cy="180" r="2.6" fill="#2fe0b2"/><rect x="706" y="222" width="6" height="6" fill="#ffd23f" transform="rotate(25 709 225)"/></g>
-            <path d="M639 148 H660 L639 190 Z" fill="#fff" opacity=".22"/>
-            <rect x="682.5" y="148" width="5" height="104" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/><rect x="639" y="193" width="92" height="5" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/>
-            <rect x="627" y="258" width="116" height="10" rx="3" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-            <rect x="623" y="274" width="124" height="6" rx="3" fill="#160c38"/><path d="M631 280 V294 M645 280 V294 M659 280 V294 M673 280 V294 M687 280 V294 M701 280 V294 M715 280 V294 M729 280 V294 M743 280 V294" stroke="#160c38" stroke-width="3.5"/><rect x="617" y="292" width="136" height="9" rx="4" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
+          <!-- lune -->
+          <g class="facade__lune">
+            <circle cx="320" cy="62" r="40" fill="none" stroke="#e8c57a" stroke-opacity=".25"/>
+            <path d="M330 40a24 24 0 1 0 12 42 19 19 0 1 1-12-42z" fill="#f7e3b2"/>
+            <path d="M342 38l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" fill="#e8c57a"/>
           </g>
 
-          <!-- ÉTAGE 1 : deux fenêtres -->
-          <g>
-            <rect x="161" y="308" width="108" height="110" rx="10" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-            <rect x="169" y="316" width="92" height="94" rx="6" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="2.5"/>
-            <g fill="#39125c" opacity=".92">
-              <g transform="translate(214 398)">
-                <circle cx="0" cy="-40" r="7"/><path d="M-5 -33 H5 L8 -6 H-8 Z"/><path d="M-8 -6 L-12 12 H12 L8 -6 Z"/>
-                <path d="M-5 -30 L-24 -44 M5 -30 L24 -36" stroke="#39125c" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-              </g>
-              <path d="M205 352 L214 336 L223 352 Z" fill="#ff5fa2"/><circle cx="214" cy="335" r="3" fill="#ffd23f"/>
-            </g>
-            <path d="M169 316 H190 L169 358 Z" fill="#fff" opacity=".22"/>
-            <rect x="212.5" y="316" width="5" height="94" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/><rect x="169" y="357" width="92" height="5" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/>
-            <rect x="157" y="416" width="116" height="10" rx="3" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-            <rect x="153" y="432" width="124" height="6" rx="3" fill="#160c38"/><path d="M161 438 V452 M175 438 V452 M189 438 V452 M203 438 V452 M217 438 V452 M231 438 V452 M245 438 V452 M259 438 V452 M273 438 V452" stroke="#160c38" stroke-width="3.5"/><rect x="147" y="450" width="136" height="9" rx="4" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
+          <!-- constellations latérales -->
+          <g fill="none" stroke="#e8c57a" stroke-opacity=".5" stroke-width="1">
+            <path d="M84 214 L124 286 L90 356 L138 430 L96 512 L120 590"/>
+            <path d="M556 208 L522 280 L552 352 L508 428 L548 506 L524 588"/>
+            <path d="M124 286 L168 262 M90 356 L56 332 M138 430 L170 456 M96 512 L64 536"/>
+            <path d="M522 280 L480 254 M552 352 L586 328 M508 428 L476 452 M548 506 L580 530"/>
           </g>
-          <g>
-            <rect x="631" y="308" width="108" height="110" rx="10" fill="#fff1d0" stroke="#120a2c" stroke-width="3"/>
-            <rect x="639" y="316" width="92" height="94" rx="6" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="2.5"/>
-            <g fill="#39125c" opacity=".92">
-              <g transform="translate(672 396)"><path d="M-16 -6 H-2 L-4 14 H-12 Z"/><rect x="-5" y="-24" width="4" height="20" rx="2"/><path d="M-16 -6 Q-4 -12 2 -20 Q6 -8 -2 -4 Z"/></g>
-              <g transform="translate(702 396)"><path d="M-14 -6 H0 L-2 14 H-10 Z"/><rect x="-1" y="-24" width="4" height="20" rx="2"/><path d="M-2 -6 Q10 -12 16 -20 Q20 -8 12 -4 Z" transform="scale(-1,1) translate(-28,0)"/></g>
-            </g>
-            <g fill="#fff4d2" opacity=".85"><circle cx="684" cy="360" r="2.4"/><circle cx="696" cy="350" r="1.8"/><circle cx="690" cy="372" r="1.6"/></g>
-            <path d="M639 316 H660 L639 358 Z" fill="#fff" opacity=".22"/>
-            <rect x="682.5" y="316" width="5" height="94" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/><rect x="639" y="357" width="92" height="5" fill="#fff1d0" stroke="#120a2c" stroke-width="1.5"/>
-            <rect x="627" y="416" width="116" height="10" rx="3" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-            <rect x="623" y="432" width="124" height="6" rx="3" fill="#160c38"/><path d="M631 438 V452 M645 438 V452 M659 438 V452 M673 438 V452 M687 438 V452 M701 438 V452 M715 438 V452 M729 438 V452 M743 438 V452" stroke="#160c38" stroke-width="3.5"/><rect x="617" y="450" width="136" height="9" rx="4" fill="#ffe4b8" stroke="#120a2c" stroke-width="2.5"/>
-          </g>
-          <!-- REZ-DE-CHAUSSÉE : café -->
-          <g>
-            <rect x="106" y="468" width="218" height="24" rx="8" fill="url(#f-enseigne)" stroke="#120a2c" stroke-width="3"/>
-            <text x="215" y="485" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#fff4d2">CAFÉ DE LA FÊTE</text>
-            <g fill="#ff6b3d" stroke="#120a2c" stroke-width="2.5"><circle cx="107.5" cy="520" r="15.5"/><circle cx="169.5" cy="520" r="15.5"/><circle cx="231.5" cy="520" r="15.5"/><circle cx="293.5" cy="520" r="15.5"/></g>
-            <g fill="#fff4d2" stroke="#120a2c" stroke-width="2.5"><circle cx="138.5" cy="520" r="15.5"/><circle cx="200.5" cy="520" r="15.5"/><circle cx="262.5" cy="520" r="15.5"/><circle cx="324.5" cy="520" r="15.5"/></g>
-            <path d="M100 496 H330 L340 520 H92 Z" fill="#ff6b3d"/>
-            <g clip-path="url(#f-clip-auvent-g)" fill="#fff4d2"><rect x="108" y="490" width="18" height="36"/><rect x="148" y="490" width="18" height="36"/><rect x="188" y="490" width="18" height="36"/><rect x="228" y="490" width="18" height="36"/><rect x="268" y="490" width="18" height="36"/><rect x="308" y="490" width="18" height="36"/></g>
-            <path d="M100 496 H330 L340 520 H92 Z" fill="none" stroke="#120a2c" stroke-width="3" stroke-linejoin="round"/>
-            <rect x="104" y="524" width="222" height="62" rx="8" fill="url(#f-vitre2)" stroke="#120a2c" stroke-width="3"/>
-            <g clip-path="url(#f-clip-cafe)">
-              <circle cx="150" cy="548" r="9" fill="#fff6c9" opacity=".9"/><circle cx="276" cy="548" r="9" fill="#fff6c9" opacity=".9"/>
-              <rect x="104" y="570" width="222" height="18" fill="#7a2f1f" opacity=".8"/>
-              <g fill="#3a1460">
-                <g transform="translate(186 568)"><circle cx="0" cy="-27" r="6"/><path d="M-7 -21 H7 L9 4 H-9 Z"/></g>
-                <g transform="translate(214 568)"><circle cx="0" cy="-25" r="6"/><path d="M-6 -19 Q0 -16 6 -19 L9 4 H-9 Z"/><path d="M6 -19 L20 -30" stroke="#3a1460" stroke-width="4" stroke-linecap="round" fill="none"/></g>
-                <g transform="translate(256 568)"><circle cx="0" cy="-27" r="6"/><path d="M-7 -21 H7 L7 4 H-7 Z"/></g>
-              </g>
-              <g fill="#ff5fa2" opacity=".9"><rect x="132" y="540" width="4" height="4"/><rect x="300" y="544" width="4" height="4"/><rect x="166" y="552" width="4" height="4"/></g>
-            </g>
-            <path d="M104 524 H126 L104 566 Z" fill="#fff" opacity=".22"/>
+          <g class="facade__etoiles" fill="#f7e3b2">
+            <path d="M84 214l3 7.6 7.6 3-7.6 3-3 7.6-3-7.6-7.6-3 7.6-3z" class="scintille"/>
+            <circle cx="124" cy="286" r="2.6"/><circle cx="90" cy="356" r="2"/><circle cx="138" cy="430" r="2.8"/><circle cx="96" cy="512" r="2"/><circle cx="120" cy="590" r="3" class="scintille"/>
+            <circle cx="168" cy="262" r="1.8"/><circle cx="56" cy="332" r="1.6"/><circle cx="170" cy="456" r="1.8"/><circle cx="64" cy="536" r="1.6"/>
+            <path d="M556 208l2.8 7 7 2.8-7 2.8-2.8 7-2.8-7-7-2.8 7-2.8z" class="scintille"/>
+            <circle cx="522" cy="280" r="2.2"/><circle cx="552" cy="352" r="2.8"/><circle cx="508" cy="428" r="2"/><circle cx="548" cy="506" r="2.6"/><circle cx="524" cy="588" r="2" class="scintille"/>
+            <circle cx="480" cy="254" r="1.8"/><circle cx="586" cy="328" r="1.6"/><circle cx="476" cy="452" r="1.8"/><circle cx="580" cy="530" r="1.6"/>
           </g>
 
-          <!-- REZ-DE-CHAUSSÉE : boutique de cadeaux -->
-          <g>
-            <rect x="598" y="466" width="170" height="24" rx="8" fill="#fff4d2" stroke="#120a2c" stroke-width="3"/>
-            <text x="683" y="483" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="13" letter-spacing="1.4" fill="#e2471c">CADEAUX</text>
-            <g fill="#ffd23f" stroke="#120a2c" stroke-width="2.5"><circle cx="577.5" cy="520" r="15.5"/><circle cx="639.5" cy="520" r="15.5"/><circle cx="701.5" cy="520" r="15.5"/><circle cx="763.5" cy="520" r="15.5"/></g>
-            <g fill="#fff4d2" stroke="#120a2c" stroke-width="2.5"><circle cx="608.5" cy="520" r="15.5"/><circle cx="670.5" cy="520" r="15.5"/><circle cx="732.5" cy="520" r="15.5"/><circle cx="794.5" cy="520" r="15.5"/></g>
-            <path d="M570 496 H800 L808 520 H562 Z" fill="#ffd23f"/>
-            <g clip-path="url(#f-clip-auvent-d)" fill="#fff4d2"><rect x="578" y="490" width="18" height="36"/><rect x="618" y="490" width="18" height="36"/><rect x="658" y="490" width="18" height="36"/><rect x="698" y="490" width="18" height="36"/><rect x="738" y="490" width="18" height="36"/><rect x="778" y="490" width="18" height="36"/></g>
-            <path d="M570 496 H800 L808 520 H562 Z" fill="none" stroke="#120a2c" stroke-width="3" stroke-linejoin="round"/>
-            <rect x="566" y="524" width="230" height="62" rx="8" fill="url(#f-vitre)" stroke="#120a2c" stroke-width="3"/>
-            <g clip-path="url(#f-clip-boutique)">
-              <rect x="627" y="576" width="7" height="14" fill="#7a3a1c"/>
-              <path d="M630 530 L606 556 H654 Z" fill="#1fa77e" stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M630 544 L602 570 H658 Z" fill="#14c79b" stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M630 558 L598 584 H662 Z" fill="#0f9c7c" stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M630 521 l2.8 6.8 7.2 .6 -5.5 4.8 1.7 7 -6.2-3.8 -6.2 3.8 1.7-7 -5.5-4.8 7.2-.6z" fill="#ffd23f" stroke="#120a2c" stroke-width="1.8" stroke-linejoin="round"/>
-              <g stroke="#120a2c" stroke-width="1.6"><circle cx="620" cy="548" r="4" fill="#ff6b3d"/><circle cx="642" cy="556" r="4" fill="#ff5fa2"/><circle cx="614" cy="566" r="4" fill="#ffd23f"/><circle cx="648" cy="570" r="4" fill="#2fe0b2"/><circle cx="628" cy="572" r="4" fill="#ff5fa2"/></g>
-              <g stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round">
-                <rect x="676" y="558" width="38" height="28" rx="4" fill="#ff5fa2"/><rect x="692" y="558" width="6" height="28" fill="#fff4d2"/><rect x="676" y="568" width="38" height="6" fill="#fff4d2"/>
-                <rect x="718" y="564" width="30" height="22" rx="4" fill="#ffd23f"/><rect x="730.5" y="564" width="5" height="22" fill="#ff6b3d"/><rect x="718" y="572" width="30" height="5" fill="#ff6b3d"/>
-                <rect x="752" y="570" width="26" height="16" rx="4" fill="#2fe0b2"/><rect x="762.5" y="570" width="5" height="16" fill="#ff5fa2"/>
-              </g>
-            </g>
-            <path d="M566 524 H588 L566 566 Z" fill="#fff" opacity=".22"/>
+          <!-- pilastres -->
+          <g fill="none" stroke="#e8c57a" stroke-opacity=".5" stroke-width="1.2">
+            <path d="M148 244 V700 M160 244 V700 M172 244 V700"/>
+            <path d="M468 244 V700 M480 244 V700 M492 244 V700"/>
+            <path d="M140 232 H180 M140 244 H180 M140 688 H180 M140 700 H180"/>
+            <path d="M460 232 H500 M460 244 H500 M460 688 H500 M460 700 H500"/>
+          </g>
+          <g fill="#e8c57a" fill-opacity=".85">
+            <path d="M160 198l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+            <path d="M480 198l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
           </g>
 
-          <!-- ENTRÉE : arche de pierre et ouverture dorée -->
-          <path d="M388 588 V442 A62 62 0 0 1 512 442 V588 Z" fill="#ffcf5e"/>
-          <path d="M366 588 V442 A84 84 0 0 1 534 442 V588 H512 V442 A62 62 0 0 0 388 442 V588 Z" fill="#fff0cd" stroke="#120a2c" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M376 588 V442 A74 74 0 0 1 524 442" fill="none" stroke="#e3b486" stroke-width="2.5"/>
-          <g stroke="#120a2c" stroke-width="3" stroke-linejoin="round">
-            <rect x="352" y="578" width="36" height="14" rx="4" fill="#ffe4b8"/><rect x="512" y="578" width="36" height="14" rx="4" fill="#ffe4b8"/>
-            <path d="M434 350 H466 L474 382 H426 Z" fill="#ffd23f"/>
-          </g>
-          <path d="M450 359 l3.3 8 8.4 .7 -6.4 5.5 1.9 8.2 -7.2-4.5 -7.2 4.5 1.9-8.2 -6.4-5.5 8.4-.7z" fill="#ff6b3d"/>
-          <!-- Lanternes murales -->
-          <g>
-            <circle cx="350" cy="470" r="46" fill="url(#f-lampe)"/><circle cx="550" cy="470" r="46" fill="url(#f-lampe)"/>
-            <g stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round">
-              <path d="M340 452 H360 L354 444 H346 Z" fill="#2a125e"/><rect x="342" y="452" width="16" height="24" rx="4" fill="#ffe08a"/>
-              <path d="M540 452 H560 L554 444 H546 Z" fill="#2a125e"/><rect x="542" y="452" width="16" height="24" rx="4" fill="#ffe08a"/>
-            </g>
+          <!-- arche : triple filet -->
+          <g fill="none" stroke-linecap="round">
+            <path d="M174 700 V300 A146 146 0 0 1 466 300 V700" stroke="#e8c57a" stroke-opacity=".28" stroke-width="1"/>
+            <path d="M188 700 V300 A132 132 0 0 1 452 300 V700" stroke="#e8c57a" stroke-opacity=".8" stroke-width="1.6"/>
+            <path d="M204 700 V300 A116 116 0 0 1 436 300 V700" stroke="#e8c57a" stroke-opacity=".42" stroke-width="1"/>
           </g>
 
-          <!-- Réverbère -->
-          <g>
-            <circle cx="76" cy="258" r="66" fill="url(#f-lampe)"/>
-            <g stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round">
-              <rect x="38" y="272" width="8" height="298" fill="#1c0f4e"/>
-              <path d="M24 588 L30 568 H54 L60 588 Z" fill="#1c0f4e"/>
-              <path d="M42 280 Q42 246 72 246" fill="none" stroke="#1c0f4e" stroke-width="6" stroke-linecap="round"/>
-              <rect x="62" y="237" width="26" height="8" rx="4" fill="#1c0f4e"/>
-              <path d="M60 247 H90 L84 278 H66 Z" fill="#ffe08a"/>
-              <path d="M58 278 H92" stroke-width="4"/>
-            </g>
-            <circle cx="76" cy="262" r="7" fill="#fff8d8" opacity=".9"/>
+          <!-- clé de voûte -->
+          <g transform="translate(320 150)">
+            <circle r="27" fill="#071226" stroke="#e8c57a" stroke-opacity=".75" stroke-width="1.2"/>
+            <path d="M0 -17 L4.6 -4.6 L17 0 L4.6 4.6 L0 17 L-4.6 4.6 L-17 0 L-4.6 -4.6 Z" fill="url(#p-or)"/>
+            <circle r="2.6" fill="#071226"/>
+          </g>
+          <g fill="#e8c57a" fill-opacity=".75">
+            <circle cx="270" cy="188" r="2.2"/><circle cx="370" cy="188" r="2.2"/>
+            <circle cx="232" cy="236" r="1.8"/><circle cx="408" cy="236" r="1.8"/>
+            <path d="M250 170l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M390 170l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
           </g>
 
-          <!-- Petit sapin en pot -->
-          <g>
-            <circle cx="852" cy="520" r="58" fill="url(#f-lampe)" opacity=".55"/>
-            <g stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round">
-              <rect x="848" y="556" width="8" height="20" fill="#7a3a1c"/>
-              <ellipse cx="852" cy="546" rx="22" ry="17" fill="#149c7a"/><ellipse cx="852" cy="522" rx="18" ry="15" fill="#17b58d"/><ellipse cx="852" cy="498" rx="13" ry="13" fill="#1fcf9f"/>
-              <path d="M836 576 H868 L862 592 H842 Z" fill="#ff6b3d"/>
-            </g>
-            <path d="M852 480 l3 7.2 7.6 .6 -5.8 5 1.8 7.4 -6.6-4 -6.6 4 1.8-7.4 -5.8-5 7.6-.6z" fill="#ffd23f" stroke="#120a2c" stroke-width="2" stroke-linejoin="round"/>
-            <g stroke="#120a2c" stroke-width="1.5"><circle cx="845" cy="546" r="3.4" fill="#ff5fa2"/><circle cx="860" cy="538" r="3.4" fill="#ffd23f"/><circle cx="852" cy="522" r="3.4" fill="#ff6b3d"/><circle cx="843" cy="500" r="3" fill="#2fe0b2"/><circle cx="860" cy="496" r="3" fill="#ff5fa2"/></g>
+          <!-- marches -->
+          <g fill="none" stroke="#e8c57a">
+            <path d="M196 700 H444" stroke-opacity=".85" stroke-width="1.6"/>
+            <path d="M160 720 H480" stroke-opacity=".55"/>
+            <path d="M124 742 H516" stroke-opacity=".35"/>
+            <path d="M150 700 V720 M490 700 V720 M114 720 V742 M526 720 V742" stroke-opacity=".35"/>
           </g>
-
-          <!-- Trottoir et reflets -->
-          <rect x="0" y="588" width="900" height="72" fill="url(#f-sol)"/>
-          <rect x="0" y="588" width="900" height="5" fill="#6a4bd8" opacity=".7"/>
-          <g stroke="#fff" stroke-width="1.5" opacity=".07"><path d="M120 594 L60 660 M300 594 V660 M540 594 V660 M760 594 L840 660"/></g>
-          <ellipse cx="76" cy="636" rx="64" ry="15" fill="url(#f-lueur)" opacity=".45"/>
-          <ellipse cx="215" cy="640" rx="112" ry="14" fill="url(#f-lueur)" opacity=".3"/>
-          <ellipse cx="680" cy="640" rx="118" ry="14" fill="url(#f-lueur)" opacity=".32"/>
-          <ellipse cx="450" cy="636" rx="132" ry="20" fill="url(#f-lueur)" opacity=".65"/>
-          <rect x="396" y="598" width="108" height="24" rx="6" fill="#ff6b3d" stroke="#120a2c" stroke-width="3"/>
-          <text x="450" y="614.5" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="10" letter-spacing="1" fill="#fff4d2">BONNE ANNÉE</text>
-
-          <!-- Guirlandes lumineuses -->
-          <g fill="none" stroke="#230f5c" stroke-width="2.5"><path d="M84 118 Q207 146 330 118"/><path d="M330 118 Q450 142 570 118"/><path d="M570 118 Q690 146 816 118"/></g>
-          <g>
-            <g fill="#ff6b3d"><circle cx="114.75" cy="124.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="237.75" cy="131.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="360" cy="123.25" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="480" cy="131.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="600.1" cy="124.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="721.5" cy="131.1" r="11" opacity=".35" filter="url(#f-flou)"/></g>
-            <g fill="#ffd23f"><circle cx="145.5" cy="128.5" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="268.5" cy="128.5" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="390" cy="127" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="510" cy="128.5" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="630.4" cy="128.5" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="752.4" cy="128.5" r="11" opacity=".35" filter="url(#f-flou)"/></g>
-            <g fill="#2fe0b2"><circle cx="176.25" cy="131.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="299.25" cy="124.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="420" cy="129.25" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="540" cy="123.25" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="660.8" cy="131.1" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="782.6" cy="124.1" r="11" opacity=".35" filter="url(#f-flou)"/></g>
-            <g fill="#ff5fa2"><circle cx="207" cy="132" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="450" cy="130" r="11" opacity=".35" filter="url(#f-flou)"/><circle cx="691.5" cy="132" r="11" opacity=".35" filter="url(#f-flou)"/></g>
-            <g stroke="#120a2c" stroke-width="1.8" stroke-linejoin="round">
-              <circle cx="114.75" cy="124.1" r="5.2" fill="#ff6b3d"/><circle cx="145.5" cy="128.5" r="5.2" fill="#ffd23f"/><circle cx="176.25" cy="131.1" r="5.2" fill="#2fe0b2"/><circle cx="207" cy="132" r="5.2" fill="#ff5fa2"/><circle cx="237.75" cy="131.1" r="5.2" fill="#ff6b3d"/><circle cx="268.5" cy="128.5" r="5.2" fill="#ffd23f"/><circle cx="299.25" cy="124.1" r="5.2" fill="#2fe0b2"/>
-              <circle cx="360" cy="123.25" r="5.2" fill="#ff6b3d"/><circle cx="390" cy="127" r="5.2" fill="#2fe0b2"/><circle cx="420" cy="129.25" r="5.2" fill="#ffd23f"/><circle cx="450" cy="130" r="5.2" fill="#ff5fa2"/><circle cx="480" cy="131.1" r="5.2" fill="#ff6b3d"/><circle cx="510" cy="128.5" r="5.2" fill="#ffd23f"/><circle cx="540" cy="123.25" r="5.2" fill="#2fe0b2"/>
-              <circle cx="600.1" cy="124.1" r="5.2" fill="#ff6b3d"/><circle cx="630.4" cy="128.5" r="5.2" fill="#ffd23f"/><circle cx="660.8" cy="131.1" r="5.2" fill="#2fe0b2"/><circle cx="691.5" cy="132" r="5.2" fill="#ff5fa2"/><circle cx="721.5" cy="131.1" r="5.2" fill="#ff6b3d"/><circle cx="752.4" cy="128.5" r="5.2" fill="#ffd23f"/><circle cx="782.6" cy="124.1" r="5.2" fill="#2fe0b2"/>
-            </g>
-            <g fill="#fff" opacity=".75"><circle cx="113" cy="122.3" r="1.5"/><circle cx="143.8" cy="126.7" r="1.5"/><circle cx="174.5" cy="129.3" r="1.5"/><circle cx="205.3" cy="130.2" r="1.5"/><circle cx="236" cy="129.3" r="1.5"/><circle cx="266.8" cy="126.7" r="1.5"/><circle cx="297.5" cy="122.3" r="1.5"/><circle cx="358.3" cy="121.5" r="1.5"/><circle cx="388.3" cy="125.2" r="1.5"/><circle cx="418.3" cy="127.5" r="1.5"/><circle cx="448.3" cy="128.2" r="1.5"/><circle cx="478.3" cy="129.3" r="1.5"/><circle cx="508.3" cy="126.7" r="1.5"/><circle cx="538.3" cy="121.5" r="1.5"/><circle cx="598.3" cy="122.3" r="1.5"/><circle cx="628.6" cy="126.7" r="1.5"/><circle cx="659" cy="129.3" r="1.5"/><circle cx="689.8" cy="130.2" r="1.5"/><circle cx="719.8" cy="129.3" r="1.5"/><circle cx="750.6" cy="126.7" r="1.5"/><circle cx="780.8" cy="122.3" r="1.5"/></g>
-          </g>
+          <ellipse cx="320" cy="702" rx="214" ry="30" fill="url(#p-sol)"/>
         </svg>
-        <div class="facade__cadre" aria-hidden="true">
+        <div class="facade__cadre">
           <div class="porte__interieur"><span class="porte__lueur"></span></div>
           <div class="porte" id="porte">
-            <span class="porte__reflet"></span>
-            <span class="porte__panneau porte__panneau--haut"></span>
-            <span class="porte__panneau porte__panneau--bas"></span>
-            <span class="porte__vitre"></span>
-            <span class="porte__plaque">31</span>
-            <span class="porte__couronne">
-              <svg viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="40" fill="none" stroke="#1f7a55" stroke-width="11" stroke-dasharray="10 4"/>
-                <circle cx="50" cy="50" r="40" fill="none" stroke="#2fe0b2" stroke-width="4" stroke-dasharray="5 9" opacity=".8"/>
-                <g fill="#ff6b3d"><circle cx="50" cy="8" r="5"/><circle cx="74" cy="16" r="4.5"/><circle cx="27" cy="17" r="4.5"/><circle cx="88" cy="38" r="4.5"/><circle cx="12" cy="40" r="4.5"/><circle cx="84" cy="68" r="4.5"/><circle cx="16" cy="66" r="4.5"/><circle cx="68" cy="86" r="4.5"/><circle cx="31" cy="85" r="4.5"/></g>
-                <g fill="#ffd23f"><circle cx="62" cy="12" r="3.4"/><circle cx="38" cy="11" r="3.4"/><circle cx="86" cy="52" r="3.4"/><circle cx="14" cy="54" r="3.4"/><circle cx="76" cy="80" r="3.4"/><circle cx="24" cy="79" r="3.4"/></g>
-                <path d="M50 34 l4.2 11.6 12.3 .5 -9.7 7.5 3.4 11.8 -10.2-6.9 -10.2 6.9 3.4-11.8 -9.7-7.5 12.3-.5z" fill="#ffd23f"/>
+            <span class="porte__motif" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <path d="M68 26a34 34 0 1 0 18 54 27 27 0 1 1-18-54z" fill="#f7e3b2"/>
+                <path d="M88 32l2.6 6.8 6.8 2.6-6.8 2.6L88 50.8l-2.6-6.8-6.8-2.6 6.8-2.6z" fill="#e8c57a"/>
+                <circle cx="34" cy="72" r="2" fill="#e8c57a"/><circle cx="52" cy="92" r="1.6" fill="#f7e3b2"/><circle cx="44" cy="36" r="1.5" fill="#f7e3b2"/>
               </svg>
             </span>
+            <span class="porte__reflet"></span>
             <span class="porte__battant" id="porte-battant"></span>
           </div>
           <div class="facade__lueur" id="facade-lueur"></div>
@@ -374,29 +198,26 @@
       </div>
 
       <div class="entree__actions" id="entree-actions">
-        <button class="btn btn--corail btn--xl" id="toquer" type="button">
+        <button class="btn btn--or btn--xl" id="toquer" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21V10.5a1.7 1.7 0 0 1 3.4 0V5.2a1.6 1.6 0 0 1 3.2 0v4.6a1.6 1.6 0 0 1 3.2 0v2a1.6 1.6 0 0 1 3.2 0V16c0 2.8-1.8 5-5 5z" fill="currentColor"/></svg>
           Toquez à la porte
         </button>
         <button class="btn-lien" id="passer" type="button">Passer <span aria-hidden="true">→</span></button>
       </div>
     </div>
-
-    <div class="marq marq--entree" aria-hidden="true">
-      <div class="marq__t">
-        <span>Bonne année</span><span>La nuit la plus fun de l'année</span><span>Bonne année</span><span>Ça va faire du bruit</span>
-        <span>Bonne année</span><span>La nuit la plus fun de l'année</span><span>Bonne année</span><span>Ça va faire du bruit</span>
-      </div>
-    </div>
   </section>
-  <!-- ============ SCÈNE 2 : LE SALON DU RÉVEILLON ============ -->
+  <!-- ============ SCÈNE 2 : LE SALON SOUS LES AURORES ============ -->
   <main class="jeu" id="jeu">
     <section class="salon" id="intro" aria-label="Votre cadeau du Nouvel An" aria-hidden="true">
       <div class="salon__ambiance" aria-hidden="true">
+        <div class="salon__aurore"></div>
         <div class="salon__mur"></div>
-        <div class="salon__plafond"></div>
-        <svg class="salon__guirlande" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMin slice"><path d="M0 10 Q300 110 600 10 Q900 110 1200 10" fill="none" stroke="#1c0d52" stroke-width="3"/><path d="M0 10 Q300 110 600 10 Q900 110 1200 10" fill="none" stroke="#ffd23f" stroke-width="1.2" stroke-dasharray="2 9" opacity=".7"/><g id="guirlande-bulbes"></g></svg>
-        <span class="lanterne lanterne--1"></span><span class="lanterne lanterne--2"></span><span class="lanterne lanterne--3"></span>
+        <svg class="salon__guirlande" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMin slice">
+          <path d="M0 10 Q300 52 600 10 Q900 52 1200 10" fill="none" stroke="rgba(232,197,122,.55)" stroke-width="1.4"/>
+          <path d="M0 10 Q300 52 600 10 Q900 52 1200 10" fill="none" stroke="rgba(247,227,178,.35)" stroke-width="1" stroke-dasharray="1 9" stroke-linecap="round"/>
+          <g id="guirlande-bulbes"></g>
+        </svg>
+        <span class="astre astre--1"></span><span class="astre astre--2"></span><span class="astre astre--3"></span>
         <span class="salon__bokeh salon__bokeh--1"></span><span class="salon__bokeh salon__bokeh--2"></span><span class="salon__bokeh salon__bokeh--3"></span><span class="salon__bokeh salon__bokeh--4"></span>
         <div class="salon__sol"></div>
         <div class="salon__tapis"></div>
@@ -404,76 +225,69 @@
 
       <div class="salon__contenu">
         <header class="topbar">
-          <p class="pastille pastille--menthe">Le salon du réveillon</p>
+          <p class="eyebrow"><span class="eyebrow__filet" aria-hidden="true"></span>Le salon du réveillon</p>
           <button class="son" id="son" type="button" aria-pressed="true" aria-label="Couper le son">
             <span class="son__rond" id="son-icone" aria-hidden="true">🔊</span><span class="son__txt" id="son-texte">Couper le son</span>
           </button>
         </header>
 
         <div class="salon__titre">
-          <p class="kicker">Bienvenue à la fête</p>
-          <h2 class="affiche affiche--salon" id="titre-intro">Un cadeau <span class="surligne">rien que pour vous</span><span id="intro-nom"></span></h2>
-          <p class="lede">Fermez les yeux, faites un vœu, puis touchez le cadeau.</p>
+          <p class="kicker">Bienvenue au réveillon</p>
+          <h2 class="titre-salon" id="titre-intro">Un cadeau <em class="surligne">rien que pour vous</em><span id="intro-nom"></span></h2>
+          <p class="lede">Fermez les yeux, faites un vœu, puis touchez l'écrin.</p>
         </div>
 
         <div class="salon__scene">
           <div class="fenetre">
             <div class="fenetre__ciel"></div>
-            <div class="fenetre__rayons"></div>
+            <div class="fenetre__aurore"></div>
             <span class="fenetre__lune"></span>
-            <svg class="nuage nuage--f1" viewBox="0 0 92 48"><path d="M20 44 Q6 44 6 32 Q6 22 18 22 Q22 8 38 8 Q52 8 56 20 Q72 18 76 30 Q88 32 86 44 Z"/></svg>
-            <svg class="nuage nuage--f2" viewBox="0 0 92 48"><path d="M20 44 Q6 44 6 32 Q6 22 18 22 Q22 8 38 8 Q52 8 56 20 Q72 18 76 30 Q88 32 86 44 Z"/></svg>
             <span class="comete"></span>
-            <svg class="fenetre__paris" viewBox="0 0 520 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <svg class="fenetre__paysage" viewBox="0 0 520 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
               <defs>
-                <radialGradient id="p-halo"><stop offset="0" stop-color="#fff3b0" stop-opacity=".9"/><stop offset=".45" stop-color="#ffb93e" stop-opacity=".3"/><stop offset="1" stop-color="#ffb93e" stop-opacity="0"/></radialGradient>
-                <linearGradient id="p-tour" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset=".45" stop-color="#ffcf4d"/><stop offset="1" stop-color="#c97a1c"/></linearGradient>
-                <linearGradient id="p-ville" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22106c"/><stop offset="1" stop-color="#0b0428"/></linearGradient>
-                <linearGradient id="p-ville2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4024a4"/><stop offset="1" stop-color="#1a0c5a"/></linearGradient>
+                <linearGradient id="p-aurore1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#86ebc9" stop-opacity="0"/><stop offset=".3" stop-color="#86ebc9" stop-opacity=".85"/><stop offset=".65" stop-color="#9ccfff" stop-opacity=".7"/><stop offset="1" stop-color="#b9a4f5" stop-opacity="0"/></linearGradient>
+                <linearGradient id="p-aurore2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9a4f5" stop-opacity="0"/><stop offset=".4" stop-color="#b9a4f5" stop-opacity=".6"/><stop offset=".8" stop-color="#86ebc9" stop-opacity=".6"/><stop offset="1" stop-color="#86ebc9" stop-opacity="0"/></linearGradient>
+                <linearGradient id="p-mont1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4272"/><stop offset="1" stop-color="#0c2142"/></linearGradient>
+                <linearGradient id="p-mont2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2445"/><stop offset="1" stop-color="#06142c"/></linearGradient>
+                <filter id="p-flou" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
               </defs>
-              <!-- Ville lointaine -->
-              <g fill="url(#p-ville2)">
-                <path d="M0 440 V310 H30 V286 L48 270 L66 286 V310 H96 V440 Z"/>
-                <path d="M96 440 V322 H140 V302 L158 288 L176 302 V322 H214 V440 Z"/>
-                <path d="M320 440 V326 H356 V306 L372 294 L388 306 V326 H414 V440 Z"/>
-                <path d="M414 440 V300 H452 V280 L470 266 L488 280 V300 H520 V440 Z"/>
+              <g filter="url(#p-flou)">
+                <path d="M-30 170 C 70 70 160 200 270 110 S 440 60 550 130" fill="none" stroke="url(#p-aurore1)" stroke-width="30" opacity=".55"/>
+                <path d="M-20 110 C 90 40 200 150 320 70 S 460 40 540 90" fill="none" stroke="url(#p-aurore2)" stroke-width="18" opacity=".45"/>
+                <path d="M40 200 C 150 130 250 230 380 150 S 500 140 540 180" fill="none" stroke="url(#p-aurore1)" stroke-width="10" opacity=".35"/>
               </g>
-              <g fill="#ffcf5d" opacity=".85">
-                <rect x="12" y="322" width="7" height="9"/><rect x="26" y="322" width="7" height="9"/><rect x="12" y="340" width="7" height="9"/><rect x="44" y="294" width="7" height="9"/><rect x="74" y="322" width="7" height="9"/><rect x="108" y="334" width="7" height="9"/><rect x="124" y="334" width="7" height="9"/><rect x="150" y="310" width="7" height="9"/><rect x="186" y="334" width="7" height="9"/><rect x="108" y="352" width="7" height="9"/>
-                <rect x="336" y="338" width="7" height="9"/><rect x="366" y="316" width="7" height="9"/><rect x="394" y="338" width="7" height="9"/><rect x="428" y="312" width="7" height="9"/><rect x="444" y="312" width="7" height="9"/><rect x="428" y="330" width="7" height="9"/><rect x="470" y="288" width="7" height="9"/><rect x="488" y="310" width="7" height="9"/><rect x="470" y="330" width="7" height="9"/>
+              <!-- montagnes lointaines -->
+              <path d="M0 440 V316 L58 268 L104 300 L172 248 L232 296 L300 256 L364 300 L432 264 L520 310 V440 Z" fill="url(#p-mont1)"/>
+              <g fill="none" stroke="#dbe9ff" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round">
+                <path d="M148 266 L172 248 L188 262 M52 280 L58 268 L70 277 M282 270 L300 256 L314 268 M418 275 L432 264 L446 276"/>
               </g>
-              <!-- Toits proches -->
-              <g fill="url(#p-ville)">
-                <path d="M0 440 V362 H24 V338 Q24 306 54 300 Q84 306 84 338 V362 H100 V378 H128 V440 Z"/>
-                <rect x="51" y="282" width="6" height="20" rx="2"/>
-                <path d="M380 440 V374 H410 V352 H438 V336 L452 322 L466 336 V352 H494 V368 H520 V440 Z"/>
-                <path d="M196 440 V396 H218 V384 H236 V440 Z"/>
-                <path d="M284 440 V390 H304 V400 H322 V440 Z"/>
+              <ellipse cx="260" cy="332" rx="300" ry="36" fill="#9ccfff" opacity=".08"/>
+              <!-- colline et sapins -->
+              <path d="M0 440 V352 C 70 328 140 346 220 336 S 380 322 520 344 V440 Z" fill="url(#p-mont2)"/>
+              <g fill="#071830">
+                <path d="M46 352l-16 28h10l-14 24h14l-16 26h44l-16-26h14l-14-24h10z"/>
+                <path d="M92 340l-12 22h7l-11 19h11l-13 22h36l-13-22h11l-11-19h7z"/>
+                <path d="M158 348l-18 32h11l-16 27h16l-18 29h50l-18-29h16l-16-27h11z"/>
+                <path d="M438 344l-15 27h9l-13 23h13l-15 25h42l-15-25h13l-13-23h9z"/>
+                <path d="M486 336l-12 22h7l-10 18h10l-12 21h34l-12-21h10l-10-18h7z"/>
+                <path d="M386 352l-10 18h6l-9 16h9l-10 18h28l-10-18h9l-9-16h6z"/>
               </g>
-              <g fill="#ffcf5d"><rect x="34" y="352" width="8" height="10"/><rect x="52" y="370" width="8" height="10"/><rect x="68" y="352" width="8" height="10"/><rect x="106" y="392" width="7" height="9"/><rect x="404" y="384" width="8" height="10"/><rect x="424" y="364" width="8" height="10"/><rect x="448" y="344" width="7" height="9"/><rect x="476" y="384" width="8" height="10"/><rect x="500" y="384" width="8" height="10"/><rect x="206" y="404" width="6" height="8"/><rect x="296" y="408" width="6" height="8"/></g>
-              <g fill="#ff8a5b"><rect x="34" y="372" width="8" height="10"/><rect x="424" y="386" width="8" height="10"/><rect x="476" y="364" width="8" height="10"/></g>
-              <!-- Tour Eiffel -->
-              <g class="tour">
-                <ellipse cx="260" cy="376" rx="128" ry="12" fill="#06021c" opacity=".5"/>
-                <circle cx="260" cy="150" r="140" fill="url(#p-halo)"/>
-                <g fill="#fff3c4" opacity=".07"><path d="M260 46 L0 0 H130 Z"/><path d="M260 46 L520 0 H390 Z"/></g>
-                <g fill="url(#p-tour)" stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round">
-                  <rect x="258" y="20" width="4" height="32" rx="2"/>
-                  <path d="M255 50 H265 L268 80 H252 Z"/><path d="M250 80 H270 L276 138 H244 Z"/><rect x="236" y="138" width="48" height="10" rx="3"/>
-                  <path d="M242 148 H278 L288 224 H232 Z"/><rect x="216" y="224" width="88" height="11" rx="3.5"/>
-                  <path d="M223 235 H297 L306 292 H214 Z"/>
-                  <path d="M214 292 L180 370 H222 C236 336 244 320 260 320 C276 320 284 336 298 370 H340 L306 292 Z"/>
-                  <rect x="174" y="366" width="52" height="9" rx="3"/><rect x="294" y="366" width="52" height="9" rx="3"/>
-                </g>
-                <g fill="none" stroke="#7a4a12" stroke-width="2" opacity=".5" stroke-linecap="round">
-                  <path d="M253 94 L267 116 M267 94 L253 116 M249 158 L271 190 M271 158 L249 190 M237 246 L283 282 M283 246 L237 282 M228 300 L248 330 M292 300 L272 330 M208 334 L240 362 M312 334 L280 362"/>
-                </g>
-                <g fill="#fff8dc"><circle cx="260" cy="42" r="4.5" class="lum lum--1"/><circle cx="252" cy="100" r="2.4" class="lum lum--3"/><circle cx="268" cy="124" r="2.4" class="lum lum--5"/><circle cx="238" cy="164" r="2.6" class="lum lum--2"/><circle cx="282" cy="164" r="2.6" class="lum lum--6"/><circle cx="228" cy="248" r="2.6" class="lum lum--4"/><circle cx="292" cy="248" r="2.6" class="lum lum--1"/><circle cx="232" cy="300" r="2.2" class="lum lum--5"/><circle cx="288" cy="300" r="2.2" class="lum lum--2"/><circle cx="214" cy="340" r="2.4" class="lum lum--3"/><circle cx="306" cy="340" r="2.4" class="lum lum--6"/><circle cx="196" cy="358" r="2.6" class="lum lum--4"/><circle cx="324" cy="358" r="2.6" class="lum lum--1"/></g>
-                <g fill="#fff6d8"><path d="M186 96 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" class="lum lum--2"/><path d="M342 120 l2.6 6 6 2.6 -6 2.6 -2.6 6 -2.6 -6 -6 -2.6 6 -2.6z" class="lum lum--5"/><path d="M318 66 l2.2 5 5 2.2 -5 2.2 -2.2 5 -2.2 -5 -5 -2.2 5 -2.2z" class="lum lum--3"/><path d="M206 178 l2 4.6 4.6 2 -4.6 2 -2 4.6 -2 -4.6 -4.6 -2 4.6 -2z" class="lum lum--6"/></g>
+              <!-- hameau -->
+              <g>
+                <rect x="262" y="380" width="34" height="24" fill="#0b2140"/>
+                <path d="M256 382l23-16 23 16z" fill="#081a34"/>
+                <rect x="300" y="388" width="26" height="18" fill="#0b2140"/><path d="M295 390l18-13 18 13z" fill="#081a34"/>
+                <rect x="232" y="392" width="24" height="16" fill="#0b2140"/><path d="M227 394l17-12 17 12z" fill="#081a34"/>
+                <rect x="271" y="387" width="5" height="6" fill="#f4d28c"/><rect x="283" y="387" width="5" height="6" fill="#f4d28c"/>
+                <rect x="309" y="393" width="4" height="5" fill="#f4d28c"/><rect x="241" y="397" width="4" height="4" fill="#f4d28c"/>
+              </g>
+              <!-- reflets sur l'eau -->
+              <rect x="0" y="408" width="520" height="32" fill="#06142a"/>
+              <g fill="none" stroke-linecap="round" opacity=".6">
+                <path d="M250 418h48M262 426h34M276 433h18" stroke="#f4d28c" stroke-opacity=".5" stroke-width="1.2"/>
+                <path d="M60 414h70M120 422h60M330 414h84M380 424h52M200 430h60" stroke="#9ccfff" stroke-opacity=".25" stroke-width="1"/>
               </g>
             </svg>
-            <span class="fenetre__croix fenetre__croix--v"></span>
-            <span class="fenetre__croix fenetre__croix--h"></span>
             <span class="fenetre__reflet"></span>
             <span class="fenetre__appui"></span>
           </div>
@@ -511,29 +325,23 @@
         <div class="jauge" id="jauge" hidden>
           <div class="jauge__haut">
             <p class="jauge__label" id="jauge-label">Touchez le cadeau — 0 / 3</p>
-            <div class="jauge__puces" aria-hidden="true"><span>★</span><span>★</span><span>★</span></div>
+            <div class="jauge__puces" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
           </div>
           <div class="jauge__piste"><div class="jauge__remplissage" id="jauge-remplissage"></div></div>
-          <p class="jauge__aide">Trois touchers pour libérer la magie ✨</p>
+          <p class="jauge__aide">Trois touchers pour libérer la magie ✦</p>
         </div>
 
         <div class="salon__cta">
-          <button class="btn btn--soleil btn--xl" id="ouvrir" type="button"><span aria-hidden="true">✦</span> Découvrir ma surprise</button>
+          <button class="btn btn--or btn--xl" id="ouvrir" type="button"><span aria-hidden="true">✦</span> Découvrir ma surprise</button>
         </div>
-      </div>
-
-      <div class="marq marq--salon" aria-hidden="true">
-        <div class="marq__t">
-          <span>Ça va faire du bruit</span><span>Bonne année</span><span>12 étoiles à accrocher</span><span>Un cadeau pour vous</span>
-          <span>Ça va faire du bruit</span><span>Bonne année</span><span>12 étoiles à accrocher</span><span>Un cadeau pour vous</span>
-        </div>
+        <p class="salon__note">Douze étoiles vous attendent au bout de la nuit</p>
       </div>
     </section>
-    <!-- Carte qui s'envole du cadeau -->
+    <!-- Carte qui s'envole de l'écrin -->
     <div class="carte-volante" id="carte-volante" aria-hidden="true" hidden>
       <div class="carte-volante__interieur">
         <div class="carte-volante__face carte-volante__face--dos">
-          <span class="carte-volante__rayons"></span>
+          <span class="carte-volante__ciel"></span>
           <span class="carte-volante__sceau">✦</span>
           <span class="carte-volante__pour">Pour vous</span>
           <span class="carte-volante__annee"><span class="js-annee">2027</span></span>
@@ -546,18 +354,18 @@
       </div>
     </div>
 
-    <!-- ============ SCÈNE 3 : LA CARTE ============ -->
+    <!-- ============ SCÈNE 3 : LA CARTE CÉLESTE ============ -->
     <section class="revele" id="revele" aria-live="polite" hidden>
       <article class="carte-voeux">
         <div class="carte-voeux__bande">
-          <span class="carte-voeux__bande-rayons" aria-hidden="true"></span>
+          <span class="carte-voeux__halo" aria-hidden="true"></span>
           <div class="carte-voeux__entete">
-            <p class="kicker kicker--claire">Pour toi, avec tous mes vœux</p>
-            <h2 class="affiche affiche--carte" id="titre-annee">Bonne année !</h2>
+            <p class="kicker">Pour toi, avec tous mes vœux</p>
+            <h2 class="titre-carte" id="titre-annee">Bonne année !</h2>
           </div>
           <div class="tampon" aria-hidden="true">
-            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#ffd23f" stroke="#120a2c" stroke-width="3.5"/><circle cx="60" cy="60" r="46" fill="none" stroke="#120a2c" stroke-width="2" stroke-dasharray="4 6"/><path d="M60 26 l7.4 20.4 21.6 .8 -17 13.4 6 21 -18-11.6 -18 11.6 6-21 -17-13.4 21.6-.8z" fill="#ff6b3d" stroke="#120a2c" stroke-width="2.5" stroke-linejoin="round"/></svg>
-            <span>31 déc.</span>
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#0a1830" stroke="#e8c57a" stroke-width="1.8"/><circle cx="60" cy="60" r="47" fill="none" stroke="#e8c57a" stroke-opacity=".55" stroke-width="1" stroke-dasharray="2 5"/><path d="M60 30l6.6 18 19 .8-14.8 12 5.2 18.4-16-10.2-16 10.2 5.2-18.4-14.8-12 19-.8z" fill="#e8c57a"/><circle cx="60" cy="60" r="4.4" fill="#0a1830"/><circle cx="60" cy="18" r="2" fill="#f7e3b2"/><circle cx="60" cy="102" r="2" fill="#f7e3b2"/></svg>
+            <span>31 · 12</span>
           </div>
         </div>
 
@@ -567,39 +375,55 @@
               <svg class="ciel" viewBox="0 0 300 300" role="img" aria-label="Un ciel du Nouvel An à illuminer d'étoiles">
                 <defs>
                   <clipPath id="ciel-clip"><circle cx="150" cy="150" r="140"/></clipPath>
-                  <radialGradient id="ciel-nuit" cx="50%" cy="30%" r="85%"><stop offset="0" stop-color="#6a3df0"/><stop offset=".45" stop-color="#34189a"/><stop offset="1" stop-color="#0c0536"/></radialGradient>
-                  <radialGradient id="lune-lueur"><stop offset="0" stop-color="#fff3c9" stop-opacity=".7"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></radialGradient>
-                  <radialGradient id="etoile-lueur"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
-                  <linearGradient id="ciel-ville" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0c55"/><stop offset="1" stop-color="#07021c"/></linearGradient>
-                  <linearGradient id="ciel-tour" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#e0912a"/></linearGradient>
+                  <radialGradient id="ciel-nuit" cx="50%" cy="28%" r="88%"><stop offset="0" stop-color="#2f5f92"/><stop offset=".45" stop-color="#173763"/><stop offset="1" stop-color="#081a36"/></radialGradient>
+                  <radialGradient id="lune-lueur"><stop offset="0" stop-color="#f7e3b2" stop-opacity=".55"/><stop offset="1" stop-color="#f7e3b2" stop-opacity="0"/></radialGradient>
+                  <radialGradient id="etoile-lueur"><stop offset="0" stop-color="#f7e3b2" stop-opacity=".9"/><stop offset="1" stop-color="#e8c57a" stop-opacity="0"/></radialGradient>
+                  <linearGradient id="ciel-aurore" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#86ebc9" stop-opacity="0"/><stop offset=".35" stop-color="#86ebc9" stop-opacity=".7"/><stop offset=".7" stop-color="#9ccfff" stop-opacity=".6"/><stop offset="1" stop-color="#b9a4f5" stop-opacity="0"/></linearGradient>
+                  <linearGradient id="ciel-sol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122c52"/><stop offset="1" stop-color="#06142c"/></linearGradient>
+                  <filter id="ciel-flou" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
                 </defs>
                 <circle cx="150" cy="150" r="140" fill="url(#ciel-nuit)"/>
                 <g clip-path="url(#ciel-clip)">
-                  <g fill="#fff4d2" opacity=".07"><path d="M150 262 L30 8 H96 Z"/><path d="M150 262 L150 4 H210 Z"/><path d="M150 262 L276 10 H212 Z"/></g>
-                  <circle cx="86" cy="92" r="32" fill="url(#lune-lueur)"/>
-                  <path d="M93 73 A21 21 0 1 0 93 113 A24 24 0 0 1 93 73 Z" fill="#fbe7ae"/>
-                  <g fill="#fff6d8"><circle cx="48" cy="150" r="1.8" class="lum lum--2"/><circle cx="252" cy="92" r="2" class="lum lum--4"/><circle cx="230" cy="56" r="1.6" class="lum lum--6"/><circle cx="126" cy="118" r="1.5" class="lum lum--1"/><circle cx="42" cy="196" r="1.6" class="lum lum--5"/><circle cx="258" cy="150" r="1.6" class="lum lum--3"/></g>
-                  <g fill="url(#ciel-ville)">
-                    <path d="M4 298 V252 H34 V238 L48 228 H70 V252 H98 V298 Z"/>
-                    <path d="M206 298 V256 H228 V242 L242 232 H262 V250 H296 V298 Z"/>
-                    <path d="M0 298 H300 V300 H0 Z"/><path d="M0 268 H300 V300 H0 Z" opacity=".55"/>
+                  <g filter="url(#ciel-flou)" fill="none" stroke-linecap="round">
+                    <path d="M-10 120 C 50 60 110 140 170 80 S 270 60 320 100" stroke="url(#ciel-aurore)" stroke-width="18" opacity=".5"/>
+                    <path d="M-10 80 C 60 40 120 100 190 50 S 270 40 320 70" stroke="url(#ciel-aurore)" stroke-width="9" opacity=".35"/>
                   </g>
-                  <g fill="#ffcf5d"><rect x="16" y="258" width="6" height="7"/><rect x="48" y="256" width="6" height="7"/><rect x="62" y="258" width="6" height="7"/><rect x="222" y="260" width="6" height="7"/><rect x="244" y="252" width="6" height="7"/><rect x="268" y="260" width="6" height="7"/></g>
-                  <g fill="url(#ciel-tour)" stroke="#120a2c" stroke-width="1.6" stroke-linejoin="round">
-                    <rect x="148.6" y="148" width="3" height="14" rx="1"/>
-                    <path d="M146 162 H154 L156 180 H144 Z"/><path d="M143 180 H157 L160 200 H140 Z"/>
-                    <rect x="136" y="200" width="28" height="4.5" rx="1.5"/><path d="M139 204.5 H161 L165 224 H135 Z"/>
-                    <path d="M135 224 L124 254 H137 C142 238 145 231 150 231 C155 231 158 238 163 254 H176 L165 224 Z"/>
+                  <circle cx="92" cy="92" r="34" fill="url(#lune-lueur)"/>
+                  <path d="M100 68a24 24 0 1 0 13 44 19 19 0 1 1-13-44z" fill="#f7e3b2"/>
+                  <path d="M116 64l2.4 6.4 6.4 2.4-6.4 2.4-2.4 6.4-2.4-6.4-6.4-2.4 6.4-2.4z" fill="#e8c57a"/>
+                  <g fill="#f7e3b2"><circle cx="48" cy="150" r="1.8" class="lum lum--2"/><circle cx="216" cy="62" r="1.8" class="lum lum--4"/><circle cx="242" cy="118" r="1.5" class="lum lum--6"/><circle cx="126" cy="120" r="1.4" class="lum lum--1"/><circle cx="44" cy="204" r="1.5" class="lum lum--5"/><circle cx="256" cy="168" r="1.5" class="lum lum--3"/><circle cx="176" cy="44" r="1.3" class="lum lum--5"/></g>
+                  <!-- montagnes lointaines et brume -->
+                  <path d="M-6 300 V234 C 28 224 62 214 98 224 S 162 214 200 224 S 262 216 306 228 V300 Z" fill="#1c4474" opacity=".9"/>
+                  <path d="M70 228 L98 214 L118 226 M182 226 L200 214 L222 226" fill="none" stroke="#dbe9ff" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
+                  <ellipse cx="150" cy="238" rx="150" ry="18" fill="#9ccfff" opacity=".1"/>
+                  <!-- colline, village et sapins -->
+                  <path d="M-6 300 V246 C 36 236 84 248 130 242 S 216 234 306 246 V300 Z" fill="url(#ciel-sol)"/>
+                  <g fill="#07172f">
+                    <path d="M42 248l-11 20h7l-9 17h9l-11 20h30l-11-20h9l-9-17h7z"/>
+                    <path d="M70 244l-8 15h5l-7 13h7l-8 15h22l-8-15h7l-7-13h5z"/>
+                    <path d="M228 246l-10 18h6l-8 16h8l-10 18h28l-10-18h8l-8-16h6z"/>
+                    <path d="M258 250l-8 14h5l-7 13h7l-8 14h22l-8-14h7l-7-13h5z"/>
                   </g>
-                  <g fill="#fff8dc"><circle cx="150" cy="152" r="2.6" class="lum lum--2"/><circle cx="146" cy="172" r="1.6" class="lum lum--4"/><circle cx="155" cy="172" r="1.6" class="lum lum--6"/><circle cx="143" cy="212" r="1.7" class="lum lum--1"/><circle cx="158" cy="212" r="1.7" class="lum lum--5"/></g>
+                  <g>
+                    <rect x="130" y="244" width="22" height="15" fill="#0b2140"/><path d="M126 246l15-11 15 11z" fill="#081a34"/>
+                    <rect x="156" y="248" width="18" height="12" fill="#0b2140"/><path d="M152 250l13-9 13 9z" fill="#081a34"/>
+                    <rect x="112" y="252" width="15" height="10" fill="#0b2140"/><path d="M109 254l10-7 10 7z" fill="#081a34"/>
+                    <g fill="#f4d28c"><rect x="134" y="248" width="4" height="5"/><rect x="144" y="248" width="4" height="5"/><rect x="161" y="252" width="3" height="4"/><rect x="169" y="252" width="3" height="4"/><rect x="118" y="255" width="3" height="3"/></g>
+                  </g>
+                  <!-- lac gelé et reflets -->
+                  <ellipse cx="152" cy="278" rx="86" ry="13" fill="#0d2a52"/>
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M128 274h36M138 279h20M146 283h8" stroke="#f4d28c" stroke-opacity=".55" stroke-width="1.3"/>
+                    <path d="M78 276h26M196 274h30M100 283h20M178 282h24" stroke="#9ccfff" stroke-opacity=".28" stroke-width="1"/>
+                  </g>
                   <g id="ciel-etoiles-ajoutees"></g>
                 </g>
-                <circle cx="150" cy="150" r="140" fill="none" stroke="rgba(255,210,63,.45)" stroke-width="1.6"/>
+                <circle cx="150" cy="150" r="140" fill="none" stroke="rgba(232,197,122,.55)" stroke-width="1.2"/>
               </svg>
               <span class="ciel__plus" aria-hidden="true">+</span>
             </button>
             <div class="carte-voeux__texte">
-              <p class="ciel-indice" id="ciel-indice">Touchez le ciel pour y accrocher des étoiles ✨</p>
+              <p class="ciel-indice" id="ciel-indice">Touchez le ciel pour y accrocher des étoiles ✦</p>
               <p class="message" id="message-carte"></p>
               <p class="signature">Avec tous mes vœux,<br><span id="signature-nom"></span></p>
             </div>
@@ -610,23 +434,17 @@
               <span id="musique-icone" aria-hidden="true">♪</span> <span id="musique-texte">Activer la mélodie</span>
             </button>
             <button class="btn btn--corail" id="ouvrir-partage" type="button">
-              <span aria-hidden="true">💌</span> Envoyer mes vœux
+              <span aria-hidden="true">✦</span> Envoyer mes vœux
             </button>
             <button class="btn btn--creme" id="revoir" type="button" hidden>
-              <span aria-hidden="true">🎆</span> Revoir la magie
+              <span aria-hidden="true">✦</span> Revoir la magie
             </button>
           </div>
         </div>
       </article>
 
       <footer class="pied">
-        <div class="marq marq--pied" aria-hidden="true">
-          <div class="marq__t">
-            <span>Bonne année</span><span>Que la fête commence</span><span>Bonne année</span><span>Ça va faire du bruit</span>
-            <span>Bonne année</span><span>Que la fête commence</span><span>Bonne année</span><span>Ça va faire du bruit</span>
-          </div>
-        </div>
-        <p class="pied__txt">Fait avec <span class="pied__coeur">♥</span> pour un Nouvel An étincelant · <span class="js-annee">2027</span></p>
+        <p class="pied__txt">Fait avec <span class="pied__coeur">♥</span> sous les étoiles · <span class="js-annee">2027</span></p>
       </footer>
     </section>
   </main>
@@ -635,7 +453,7 @@
     <div class="partage__cadre">
       <div class="partage__bande">
         <div>
-          <p class="kicker kicker--claire">Partagez la fête</p>
+          <p class="kicker">Partagez la nuit</p>
           <h2 class="partage__titre" id="partage-titre">Envoyer mes vœux</h2>
         </div>
         <button class="partage__fermer" id="partage-fermer" type="button" aria-label="Fermer la fenêtre">×</button>
@@ -655,9 +473,9 @@
           <fieldset class="messages-choix">
             <legend>Choisissez votre message</legend>
             <div class="messages-choix__grille">
-              <label class="choix"><input type="radio" name="msg" value="famille" checked><span>🏡 Famille</span></label>
-              <label class="choix"><input type="radio" name="msg" value="ami"><span>🌟 Ami</span></label>
-              <label class="choix"><input type="radio" name="msg" value="amour"><span>💌 Amour</span></label>
+              <label class="choix"><input type="radio" name="msg" value="famille" checked><span>Famille</span></label>
+              <label class="choix"><input type="radio" name="msg" value="ami"><span>Ami</span></label>
+              <label class="choix"><input type="radio" name="msg" value="amour"><span>Amour</span></label>
             </div>
           </fieldset>
         </form>
@@ -680,20 +498,19 @@
         <p class="partage__statut" id="partage-statut" role="status" aria-live="polite"></p>
 
         <div class="partage__grille">
-          <a class="partage__option" id="part-whatsapp" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💬</span> WhatsApp</a>
-          <a class="partage__option" id="part-sms"><span aria-hidden="true">✉️</span> SMS</a>
-          <a class="partage__option" id="part-facebook" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span> Facebook</a>
-          <a class="partage__option" id="part-telegram" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✈</span> Telegram</a>
-          <a class="partage__option" id="part-x" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">𝕏</span> X</a>
-          <a class="partage__option" id="part-email"><span aria-hidden="true">@</span> E-mail</a>
-          <button class="partage__option" id="part-copier" type="button"><span aria-hidden="true">🔗</span> Copier le lien</button>
-          <button class="partage__option" id="part-natif" type="button" hidden><span aria-hidden="true">↗</span> Plus de partages</button>
+          <a class="partage__option" id="part-whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="partage__option" id="part-sms">SMS</a>
+          <a class="partage__option" id="part-facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a class="partage__option" id="part-telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="partage__option" id="part-x" target="_blank" rel="noopener noreferrer">X</a>
+          <a class="partage__option" id="part-email">E-mail</a>
+          <button class="partage__option" id="part-copier" type="button">Copier le lien</button>
+          <button class="partage__option" id="part-natif" type="button" hidden>Plus de partages</button>
         </div>
         <p class="partage__aide" id="partage-aide">Renseignez le nom du destinataire pour activer le partage.</p>
       </div>
     </div>
   </dialog>
-
   <script src="script.js"></script>
 </body>
 </html>

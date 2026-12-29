@@ -1,6 +1,8 @@
-# Bonne année ✦ — La nuit la plus fun de l'année
+# Bonne année ✦ — Nuit céleste
 
-Site de vœux du Nouvel An en HTML / CSS / JavaScript pur, sans framework, sans bibliothèque ni ressource externe (polices système, illustrations SVG, sons synthétisés en Web Audio).
+Site de vœux du Nouvel An en HTML / CSS / JavaScript pur, sans framework, sans bibliothèque ni ressource externe (polices système Georgia et Segoe UI, illustrations SVG, sons synthétisés en Web Audio).
+
+Direction artistique **« Nuit céleste »** : bleu nuit et or, aurores menthe et glace, typographie serif éditoriale, petites capitales espacées, filets dorés, verre dépoli, arches et étoiles. Aucun bandeau défilant, aucun défilement horizontal.
 
 ## Personnaliser
 
@@ -18,24 +20,31 @@ Puis rechargez la page, ou redéployez avec `npx vercel --prod --yes` et `git pu
 
 ## Le parcours
 
-- **Chargement** : badge circulaire tournant « La fête se prépare » et barre de progression
-- **Entrée du réveillon** (< 5 s, bouton « Passer ») : affiche « Bonne année » avec l'année à venir, façade parisienne illustrée (fenêtres éclairées, guirlande animée, café de la fête, boutique de cadeaux), porte « 31 » 3D. « Toquez à la porte » : deux coups, ouverture 3D de la porte, flash lumineux, zoom et arrivée dans le salon
-- **Le salon du réveillon** : fenêtre en arche sur Paris et la tour Eiffel dorée, rideaux, guirlande lumineuse, cadeau 3D posé sur le rebord
-- **Cadeau à toucher trois fois** : jauge de magie, secousses croissantes, éclats d'étincelles, puis ouverture en séquence (explosion dorée, carte volante 3D, message écrit lettre par lettre)
-- **La carte de vœux** : en-tête violette à rayons et sceau « 31 déc. », ciel de Paris à étoiler (12 étoiles au toucher), message personnalisé, signature
-- **Ciel à étoiler** : 12 étoiles scintillantes et note musicale à chaque étoile accrochée
+- **Chargement** : astre lunaire doré, barre de progression et messages célestes (« On allume les étoiles… »)
+- **Entrée du réveillon** (< 5 s, bouton « Passer ») : titre serif « Bonne Année » avec l'année à venir, label « 31 décembre · Réveillon », constellations, portail céleste doré (lune, arche, pilastres, marches) et porte 3D. « Toquez à la porte » : deux coups, ouverture 3D de la porte, flash lumineux, zoom et arrivée dans le salon
+- **Le salon du réveillon** : verrière en arche sur un paysage d'hiver sous les aurores (montagnes, sapins, hameau, lacs gelés), rideaux bleu nuit à galon doré, guirlande lumineuse, écrin 3D ivoire à ruban sarcelle et nœud doré
+- **Cadeau à toucher trois fois** : jauge de verre, secousses croissantes, éclats d'étincelles, puis ouverture en séquence (rayons dorés, carte volante 3D, message écrit lettre par lettre)
+- **La carte de vœux** : en-tête nuit céleste avec sceau « 31 · 12 », ciel à étoiler (lune, aurores, montagnes, village et reflets), message personnalisé, signature
+- **Ciel à étoiler** : 12 étoiles scintillantes (or, ivoire, rose, menthe) et note musicale à chaque étoile accrochée
 - **Clic sur la carte** : une fusée pyrotechnique s'envole vers le point touché
-- **Feux d'artifice** en continu sur la carte (5 types : pivoine, anneau, saule, craquelage, double) avec traînées, poussière dorée, confettis et bandeau défilant corail
+- **Feux d'artifice** en continu sur la carte (5 types : pivoine, anneau, saule, craquelage, double) avec traînées, poussière dorée et confettis aux couleurs de la nuit céleste — sans bandeau défilant
 - **Aucun compte à rebours**
 - **Sons Web Audio** créés uniquement après le premier toucher : coups à la porte, whoosh, carillon, touchers, ouverture, pétards ; mélodie originale entièrement synthétisée activable au clic et bouton pour couper le son
 - **Bouton « Envoyer mes vœux »** : nom du destinataire obligatoire, expéditeur, 3 messages au choix conservés dans le lien, aperçu et partage WhatsApp, SMS, Facebook, Telegram, X, e-mail, copie du lien et partage natif (`navigator.share`)
 - **Bouton « Revoir la magie »** : retour au salon (ou relance directe de l'ouverture si l'on est arrivé par « Passer »)
 - **Accessibilité** : navigation clavier, focus géré, textes alternatifs, `prefers-reduced-motion` (animations désactivées, récit direct, loader et feux d'artifice sautés)
-- **Image Open Graph** `og-image.png` (1200 × 630) et favicon intégrés
+- **Image Open Graph** `og-image.png` (1200 × 630, affiche « Nuit céleste ») et favicon lune intégrés
+
+## Palette
+
+- Nuits : `#040a18`, `#071226`, `#0c1e3c`, `#132c54`, `#1d4272`
+- Or : `#e8c57a`, `#f7e3b2`, `#b98c3e`, `#fbf0d6`
+- Ivoire : `#f7f2e6`
+- Accents : menthe `#86ebc9`, glace `#9ccfff`, rose `#f2a9bd`, violine `#b9a4f5`
 
 ## Structure
 
-- `index.html` — structure, illustrations SVG (façade, fenêtre parisienne, ciel), dialogues
-- `style.css` — thème « affiche illustrée » : nuit violette, encre, crème, corail, soleil, menthe, rose ; boutons pilules à ombre dure, marquees inclinées, grain, animations
+- `index.html` — structure, illustrations SVG (portail céleste, verrière paysagée, ciel de la carte), dialogues
+- `style.css` — thème « Nuit céleste » : dégradés nocturnes, aurores, verre dépoli, filets or, typographie serif, écrin 3D, responsive, `prefers-reduced-motion`
 - `script.js` — personnalisation, loader, scènes, audio Web Audio, feux d'artifice, ciel, partage
 - `og-image.png` — image de partage 1200 × 630

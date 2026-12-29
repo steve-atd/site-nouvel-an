@@ -77,11 +77,11 @@ const EXPEDITEUR = "[MON NOM]";
   const loaderMsg = $("loader-msg");
   const loaderPct = $("loader-pourcent");
   const ETAPES_LOADER = [
-    [0, "On gonfle les ballons…"],
-    [24, "On allume les guirlandes…"],
-    [48, "On répète les pas de danse…"],
-    [72, "On emballe votre cadeau…"],
-    [93, "La fête est prête ! ✨"]
+    [0, "On allume les étoiles…"],
+    [24, "On déploie les aurores…"],
+    [48, "On accorde la mélodie du ciel…"],
+    [72, "On referme l'écrin…"],
+    [93, "La nuit est prête ! ✦"]
   ];
   let loaderTermine = false;
   function terminerLoader() {
@@ -118,10 +118,10 @@ const EXPEDITEUR = "[MON NOM]";
   (function poserGuirlande() {
     const groupe = $("guirlande-bulbes");
     if (!groupe) return;
-    const couleurs = ["#ff6b3d", "#ffd23f", "#2fe0b2", "#ff5fa2", "#7c4dff", "#fff4d2"];
+    const couleurs = ["#f7e3b2", "#e8c57a", "#86ebc9", "#9ccfff", "#f2a9bd", "#fffaf0"];
     const segments = [
-      [[0, 10], [300, 110], [600, 10]],
-      [[600, 10], [900, 110], [1200, 10]]
+      [[0, 10], [300, 52], [600, 10]],
+      [[600, 10], [900, 52], [1200, 10]]
     ];
     const point = (p0, p1, p2, t) => {
       const u = 1 - t;
@@ -139,7 +139,7 @@ const EXPEDITEUR = "[MON NOM]";
         const halo = document.createElementNS(SVG_NS, "circle");
         halo.setAttribute("cx", x.toFixed(1));
         halo.setAttribute("cy", (y + 7).toFixed(1));
-        halo.setAttribute("r", "15");
+        halo.setAttribute("r", "18");
         halo.setAttribute("fill", couleur);
         halo.setAttribute("opacity", ".16");
         halo.setAttribute("class", "bulbe-halo");
@@ -147,10 +147,10 @@ const EXPEDITEUR = "[MON NOM]";
         const ampoule = document.createElementNS(SVG_NS, "circle");
         ampoule.setAttribute("cx", x.toFixed(1));
         ampoule.setAttribute("cy", (y + 7).toFixed(1));
-        ampoule.setAttribute("r", "5.4");
+        ampoule.setAttribute("r", "6.5");
         ampoule.setAttribute("fill", couleur);
-        ampoule.setAttribute("stroke", "#120a2c");
-        ampoule.setAttribute("stroke-width", "1.6");
+        ampoule.setAttribute("stroke", "#071226");
+        ampoule.setAttribute("stroke-width", "1.4");
         ampoule.setAttribute("class", "bulbe");
         ampoule.style.animationDelay = `${(-k * 0.23).toFixed(2)}s`;
         groupe.appendChild(ampoule);
@@ -162,8 +162,8 @@ const EXPEDITEUR = "[MON NOM]";
   /* ============================================================
      CIEL : étoiles, poussière dorée, feux d'artifice et confettis
      ============================================================ */
-  const PALETTE_FEUX = ["#ffd23f", "#ff6b3d", "#ff5fa2", "#2fe0b2", "#9d7bff", "#5aa7ff", "#fff4d2"];
-  const PALETTE_CONFETTIS = ["#ff6b3d", "#ffd23f", "#2fe0b2", "#ff5fa2", "#7c4dff", "#fff4d2", "#5aa7ff"];
+  const PALETTE_FEUX = ["#f7e3b2", "#e8c57a", "#f2a9bd", "#86ebc9", "#b9a4f5", "#9ccfff", "#fffaf0"];
+  const PALETTE_CONFETTIS = ["#e8c57a", "#f7e3b2", "#86ebc9", "#f2a9bd", "#b9a4f5", "#fffaf0", "#9ccfff"];
   const canvasEtoiles = $("etoiles");
   const canvasPoussiere = $("poussiere");
   const canvasMagie = $("magie");
@@ -223,7 +223,7 @@ const EXPEDITEUR = "[MON NOM]";
       amp: aleatoire(6, 22),
       opacite: grosse ? aleatoire(0.55, 0.95) : aleatoire(0.25, 0.65),
       scintille: grosse,
-      couleur: Math.random() < 0.72 ? "#ffd23f" : (Math.random() < 0.5 ? "#ff9a5c" : "#fff4d2")
+      couleur: Math.random() < 0.72 ? "#f2d596" : (Math.random() < 0.5 ? "#9ccfff" : "#fff8ea")
     };
   }
 
@@ -250,12 +250,12 @@ const EXPEDITEUR = "[MON NOM]";
       const a = anime
         ? Math.min(1, Math.max(0.08, e.base + 0.3 * Math.sin(temps * e.vitesse + e.phase)))
         : e.base;
-      ctxEtoiles.fillStyle = `rgba(255, 244, 214, ${a})`;
+      ctxEtoiles.fillStyle = `rgba(247, 241, 226, ${a})`;
       ctxEtoiles.beginPath();
       ctxEtoiles.arc(e.x, e.y, e.r, 0, TAU);
       ctxEtoiles.fill();
       if (e.r > 1.35) {
-        ctxEtoiles.strokeStyle = `rgba(255, 244, 214, ${a * 0.55})`;
+        ctxEtoiles.strokeStyle = `rgba(247, 241, 226, ${a * 0.55})`;
         ctxEtoiles.lineWidth = 0.7;
         ctxEtoiles.beginPath();
         ctxEtoiles.moveTo(e.x - e.r * 3.2, e.y);
@@ -284,7 +284,7 @@ const EXPEDITEUR = "[MON NOM]";
       if (p.scintille) {
         ctxPoussiere.globalAlpha = alpha;
         ctxPoussiere.drawImage(spriteLueur(p.couleur), p.x - p.r * 4, p.y - p.r * 4, p.r * 8, p.r * 8);
-        ctxPoussiere.strokeStyle = "#fff8dc";
+        ctxPoussiere.strokeStyle = "#fff8ea";
         ctxPoussiere.lineWidth = 0.8;
         ctxPoussiere.beginPath();
         ctxPoussiere.moveTo(p.x - p.r * 4.5, p.y);
@@ -333,7 +333,7 @@ const EXPEDITEUR = "[MON NOM]";
     });
   }
 
-  function lueurExplosion(x, y, taille, couleur = "#fff8dc") {
+  function lueurExplosion(x, y, taille, couleur = "#fff8ea") {
     ajouterParticule({ type: "lueur", x, y, r: taille, couleur, duree: 0.42, vie: 0 });
   }
 
@@ -355,18 +355,18 @@ const EXPEDITEUR = "[MON NOM]";
       ajouterParticule({
         type: "etoile", x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 110,
         r: aleatoire(5, 10), rot: Math.random() * TAU, vrot: aleatoire(-4, 4),
-        couleur: i % 3 === 0 ? "#fff6d8" : choisir(PALETTE_FEUX), vie: 0, duree: aleatoire(1.4, 2.3),
+        couleur: i % 3 === 0 ? "#f7e3b2" : choisir(PALETTE_FEUX), vie: 0, duree: aleatoire(1.4, 2.3),
         gravite: 250, friction: 1.3
       });
     }
   }
 
-  function declencherEtincelles(x, y, nb = 10, couleur = "#ffd23f") {
+  function declencherEtincelles(x, y, nb = 10, couleur = "#f2d596") {
     if (reducedMotion.matches) return;
     for (let i = 0; i < nb; i++) {
       const a = aleatoire(0, TAU);
       const v = aleatoire(60, 240);
-      etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v - 30, i % 2 ? couleur : "#fff4d2", {
+      etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v - 30, i % 2 ? couleur : "#fff8ea", {
         taille: aleatoire(1.2, 2.3), gravite: 70, friction: 2.2, duree: aleatoire(0.5, 0.95), scintille: i % 2 === 0
       });
     }
@@ -375,7 +375,7 @@ const EXPEDITEUR = "[MON NOM]";
   // -- Explosions : plusieurs styles pour un vrai feu d'artifice
   function exploserFusee(f) {
     const x = f.x, y = Math.max(36, f.y);
-    const c1 = f.couleur, c2 = f.couleur2 || "#fff4d2";
+    const c1 = f.couleur, c2 = f.couleur2 || "#fff8ea";
     const type = f.type || "peony";
     lueurExplosion(x, y, type === "crackle" ? 110 : 95, c1);
 
@@ -393,7 +393,7 @@ const EXPEDITEUR = "[MON NOM]";
       }
       for (let i = 0; i < 22; i++) {
         const a = aleatoire(0, TAU), v = aleatoire(40, 120);
-        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, "#fff4d2", {
+        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, "#fff8ea", {
           taille: aleatoire(1.2, 2), gravite: 60, friction: 1.6, duree: aleatoire(0.6, 1), scintille: true
         });
       }
@@ -402,20 +402,20 @@ const EXPEDITEUR = "[MON NOM]";
       for (let i = 0; i < n; i++) {
         const a = (i / n) * TAU + aleatoire(-0.1, 0.1);
         const v = aleatoire(190, 310);
-        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v - 20, i % 4 === 0 ? "#fff4d2" : (i % 2 ? c1 : (c2 === "#fff4d2" ? "#ffb23e" : c2)), {
+        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v - 20, i % 4 === 0 ? "#fff8ea" : (i % 2 ? c1 : (c2 === "#fff8ea" ? "#e8c57a" : c2)), {
           taille: aleatoire(1.3, 2.1), gravite: 175, friction: 0.85, duree: aleatoire(1.9, 2.7), scintille: true
         });
       }
     } else if (type === "crackle") {
       for (let i = 0; i < 46; i++) {
         const a = aleatoire(0, TAU), v = aleatoire(160, 330);
-        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, i % 3 === 0 ? "#fff4d2" : c1, {
+        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, i % 3 === 0 ? "#fff8ea" : c1, {
           taille: aleatoire(1.5, 2.6), gravite: 80, friction: 1.6, duree: aleatoire(0.5, 0.85)
         });
       }
       for (let i = 0; i < 56; i++) {
         const a = aleatoire(0, TAU), v = aleatoire(30, 230);
-        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, i % 3 === 0 ? "#fff4d2" : (i % 2 ? c2 : c1), {
+        etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, i % 3 === 0 ? "#fff8ea" : (i % 2 ? c2 : c1), {
           taille: aleatoire(1.2, 2.2), gravite: 110, friction: 1.9, duree: aleatoire(0.7, 1.35), scintille: true
         });
       }
@@ -438,7 +438,7 @@ const EXPEDITEUR = "[MON NOM]";
       for (let i = 0; i < n; i++) {
         const a = (i / n) * TAU + aleatoire(-0.12, 0.12);
         const v = aleatoire(95, 320) * (i % 3 === 0 ? 1.08 : 1);
-        const couleur = i % 5 === 0 ? "#fff4d2" : (i % 2 ? c1 : c2);
+        const couleur = i % 5 === 0 ? "#fff8ea" : (i % 2 ? c1 : c2);
         etincelle(x, y, Math.cos(a) * v, Math.sin(a) * v, couleur, {
           taille: aleatoire(1.4, 2.6), gravite: 90, friction: 1.35, duree: aleatoire(1, 1.85), scintille: i % 4 === 0
         });
@@ -509,13 +509,13 @@ const EXPEDITEUR = "[MON NOM]";
         const p0 = f.traînee[i - 1], p1 = f.traînee[i];
         const k = i / n;
         ctxMagie.globalAlpha = k * 0.62;
-        ctxMagie.strokeStyle = i % 3 === 0 ? "#fff4d2" : f.couleur;
+        ctxMagie.strokeStyle = i % 3 === 0 ? "#fff8ea" : f.couleur;
         ctxMagie.lineWidth = 0.8 + k * 2.3;
         ctxMagie.beginPath(); ctxMagie.moveTo(p0.x, p0.y); ctxMagie.lineTo(p1.x, p1.y); ctxMagie.stroke();
       }
       ctxMagie.globalAlpha = 1;
       ctxMagie.drawImage(spriteLueur(f.couleur), f.x - 14, f.y - 14, 28, 28);
-      ctxMagie.fillStyle = "#fff8dc";
+      ctxMagie.fillStyle = "#fff8ea";
       ctxMagie.beginPath(); ctxMagie.arc(f.x, f.y, 2.6, 0, TAU); ctxMagie.fill();
     }
     fusees = fuseesRestantes;
@@ -1088,7 +1088,7 @@ const EXPEDITEUR = "[MON NOM]";
     jaugeLabel.textContent = `Touchez le cadeau — ${touches} / 3`;
     jouerToucher(touches);
     const pos = centreDe(cadeau, 0.4);
-    declencherEtincelles(pos.x, pos.y, 8 + touches * 4, touches === 3 ? "#ffd23f" : "#ff6b3d");
+    declencherEtincelles(pos.x, pos.y, 8 + touches * 4, touches === 3 ? "#f2d596" : "#f2a9bd");
     if (touches >= 3) {
       gateActif = false;
       programmer(minuteurs, () => demarrerOuverture(true), 280);
@@ -1169,7 +1169,7 @@ const EXPEDITEUR = "[MON NOM]";
     [97, 52], [139, 43], [182, 58], [66, 96], [111, 88], [156, 85],
     [201, 101], [66, 136], [108, 124], [188, 128], [218, 152], [225, 106]
   ];
-  const COULEURS_ETOILES = ["#ffe27a", "#ffffff", "#ff9ecb", "#7ff2d7"];
+  const COULEURS_ETOILES = ["#f7e3b2", "#fffaf0", "#f2a9bd", "#86ebc9"];
   const cielEtoiles = $("ciel-etoiles-ajoutees");
   const cielIndice = $("ciel-indice");
   const cielBouton = $("ciel-interactif");
@@ -1198,13 +1198,13 @@ const EXPEDITEUR = "[MON NOM]";
     const etoile = document.createElementNS(SVG_NS, "path");
     etoile.setAttribute("d", "M0 -11 L2.5 -2.5 L11 0 L2.5 2.5 L0 11 L-2.5 2.5 L-11 0 L-2.5 -2.5 Z");
     etoile.setAttribute("fill", couleur);
-    etoile.setAttribute("stroke", "#120a2c");
+    etoile.setAttribute("stroke", "#071226");
     etoile.setAttribute("stroke-width", "1.5");
     etoile.setAttribute("stroke-linejoin", "round");
 
     const coeur = document.createElementNS(SVG_NS, "circle");
     coeur.setAttribute("r", "2");
-    coeur.setAttribute("fill", "#fffdf5");
+    coeur.setAttribute("fill", "#fffaf0");
 
     forme.appendChild(etoile);
     forme.appendChild(coeur);
@@ -1229,7 +1229,7 @@ const EXPEDITEUR = "[MON NOM]";
     carteVoeux.addEventListener("click", (e) => {
       if (e.button !== 0) return;
       if (e.target.closest("button, a, input, label, select, textarea, dialog")) return;
-      declencherEtincelles(e.clientX, e.clientY, 6, "#ffd23f");
+      declencherEtincelles(e.clientX, e.clientY, 6, "#f2d596");
       lancerFusee(e.clientX, e.clientY);
       jouerWhoosh(0.5, 0.07, 700, 2500);
     });
