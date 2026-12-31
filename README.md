@@ -1,6 +1,6 @@
 # Bonne année ✦ — Nuit céleste
 
-Site de vœux du Nouvel An en HTML / CSS / JavaScript pur, sans framework, sans bibliothèque ni ressource externe (polices système Georgia et Segoe UI, illustrations SVG, sons synthétisés en Web Audio).
+Site de vœux du Nouvel An en HTML / CSS / JavaScript pur, sans framework, sans bibliothèque ni ressource externe (polices système Georgia et Segoe UI, polices Lobster et Playfair Display auto-hébergées pour « New Year Fireworks 2027 », illustrations SVG, sons synthétisés en Web Audio).
 
 Direction artistique **« Nuit céleste »** : bleu nuit et or, aurores menthe et glace, typographie serif éditoriale, petites capitales espacées, filets dorés, verre dépoli, arches et étoiles. Aucun bandeau défilant, aucun défilement horizontal.
 
@@ -28,6 +28,7 @@ Puis rechargez la page, ou redéployez avec `npx vercel --prod --yes` et `git pu
 - **Ciel à étoiler** : 12 étoiles scintillantes (or, ivoire, rose, menthe) et note musicale à chaque étoile accrochée
 - **Clic sur la carte** : une fusée pyrotechnique s'envole vers le point touché
 - **Feux d'artifice** en continu sur la carte (5 types : pivoine, anneau, saule, craquelage, double) avec traînées, poussière dorée et confettis aux couleurs de la nuit céleste — sans bandeau défilant
+- **New Year Fireworks 2027** : sous la carte, une section dédiée rejoue le spectacle complet (compte à rebours 3-2-1, ville illuminée, feux d'artifice, message « Happy New Year 2027 » en paillettes) en boucle de 12,2 s. Le canvas s'adapte au téléphone et à l'ordinateur, l'animation s'arrête dès qu'il quitte l'écran et se fige en image fixe avec `prefers-reduced-motion`
 - **Aucun compte à rebours**
 - **Sons Web Audio** créés uniquement après le premier toucher : coups à la porte, whoosh, carillon, touchers, ouverture, pétards ; mélodie originale entièrement synthétisée activable au clic et bouton pour couper le son
 - **Bouton « Envoyer mes vœux »** : nom du destinataire obligatoire, expéditeur, 3 messages au choix conservés dans le lien, aperçu et partage WhatsApp, SMS, Facebook, Telegram, X, e-mail, copie du lien et partage natif (`navigator.share`)
@@ -47,4 +48,7 @@ Puis rechargez la page, ou redéployez avec `npx vercel --prod --yes` et `git pu
 - `index.html` — structure, illustrations SVG (portail céleste, verrière paysagée, ciel de la carte), dialogues
 - `style.css` — thème « Nuit céleste » : dégradés nocturnes, aurores, verre dépoli, filets or, typographie serif, écrin 3D, responsive, `prefers-reduced-motion`
 - `script.js` — personnalisation, loader, scènes, audio Web Audio, feux d'artifice, ciel, partage
+- `feux-2027.css` — styles isolés de la section « New Year Fireworks 2027 » (sous `.feux-2027` et `#feux-2027-canvas` uniquement) et déclaration des polices auto-hébergées
+- `feux-2027.js` — animation « New Year Fireworks 2027 » : IIFE autonome, `celebrate(t)` reprise telle quelle, arrêt hors écran via `IntersectionObserver`
+- `polices/` — Lobster 400 et Playfair Display italique 800 (sous-ensembles latins `.woff2`, licence dans `polices/LICENCES.md`)
 - `og-image.png` — image de partage 1200 × 630

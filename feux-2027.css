@@ -1,0 +1,76 @@
+/* ============================================================
+   NEW YEAR FIREWORKS 2027 — section « feux-2027 »
+   Styles strictement isolés sous .feux-2027 et #feux-2027-canvas :
+   aucun sélecteur global (body, h1, canvas…) n'est employé, le
+   reste du site n'est donc jamais touché.
+   ============================================================ */
+
+/* Polices auto-hébergées (sous-ensembles latins, licence SIL OFL 1.1) */
+@font-face {
+  font-family: "Lobster";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("polices/lobster-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("polices/playfair-display-800-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- La section, dans le langage « Nuit céleste » du site ---------- */
+.feux-2027 {
+  position: relative; isolation: isolate; width: min(980px, 100%); margin: 0;
+  display: grid; justify-items: center; gap: clamp(16px, 2.6vw, 26px);
+  padding: clamp(24px, 3.6vw, 42px) clamp(14px, 3.2vw, 38px) clamp(18px, 3vw, 34px);
+  color: var(--ivoire); border: 1px solid var(--filet-fort); border-radius: 22px;
+  background:
+    radial-gradient(64% 48% at 88% 0%, rgba(232, 197, 122, .16) 0%, transparent 62%),
+    radial-gradient(58% 46% at 0% 100%, rgba(134, 235, 201, .12) 0%, transparent 62%),
+    linear-gradient(165deg, rgba(20, 44, 82, .9) 0%, rgba(10, 25, 52, .94) 46%, rgba(5, 13, 30, .96) 100%);
+  backdrop-filter: blur(18px) saturate(1.15); -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  box-shadow: 0 44px 90px -32px rgba(1, 4, 12, .92), 0 0 0 6px rgba(6, 15, 32, .5), 0 0 0 7px rgba(232, 197, 122, .2), inset 0 1px 0 rgba(247, 242, 230, .1);
+}
+.feux-2027::before {
+  content: ""; position: absolute; inset: 7px; z-index: 0; pointer-events: none;
+  border: 1px solid rgba(232, 197, 122, .2); border-radius: 16px;
+}
+
+.feux-2027__entete {
+  position: relative; z-index: 1; display: grid; justify-items: center; gap: clamp(6px, 1vw, 10px);
+  max-width: 660px; text-align: center;
+}
+.feux-2027__titre {
+  margin: 0; font-family: var(--ff-d); font-weight: 400; font-size: clamp(28px, 4.2vw, 52px);
+  line-height: 1.04; letter-spacing: -.015em; color: var(--ivoire); text-wrap: balance;
+  text-shadow: 0 4px 30px rgba(2, 6, 16, .55);
+}
+.feux-2027__titre em { font-style: italic; color: var(--or-clair); text-shadow: 0 4px 26px rgba(232, 197, 122, .25); }
+.feux-2027__entete .lede { text-align: center; }
+
+/* ---------- L'écran de l'animation : même rendu 720 × 440, adaptatif ---------- */
+.feux-2027__cadre {
+  position: relative; z-index: 1; width: 100%; max-width: 734px; margin: 0; padding: 6px;
+  border: 1px solid rgba(232, 197, 122, .42); border-radius: 18px;
+  background: linear-gradient(180deg, rgba(232, 197, 122, .2), rgba(6, 15, 32, .72));
+  box-shadow: 0 30px 60px -26px rgba(1, 4, 12, .95), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+#feux-2027-canvas {
+  display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 720 / 440;
+  margin: 0 auto; border-radius: 12px; background: #050718;
+  box-shadow: 0 0 0 1px rgba(2, 6, 16, .7), 0 0 34px -6px rgba(232, 197, 122, .22);
+}
+
+/* ---------- Téléphone : l'écran occupe toute la largeur disponible ---------- */
+@media (max-width: 640px) {
+  .feux-2027 { gap: 16px; padding: 22px 12px 16px; border-radius: 18px; }
+  .feux-2027::before { inset: 5px; border-radius: 12px; }
+  .feux-2027__titre { font-size: clamp(26px, 8vw, 40px); }
+  .feux-2027__cadre { max-width: 100%; padding: 4px; border-radius: 14px; }
+  #feux-2027-canvas { border-radius: 10px; }
+}
